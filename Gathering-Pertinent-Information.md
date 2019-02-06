@@ -37,4 +37,45 @@ https://www.lego.com/en-us/mindstorms/videos/machin3-b99753b03d614e75951558a15a6
  The music box has 1 P-Brick, 1 large motor and 4 color sensors. To get the machine going, you need to choose an object and place it in the mount on the motor. When it’s in place, you rotate the object and keep going and release, for it to automatically begin to unwind. While it unwinds, a music clip plays! To play a different clip, choose another object! 
 
 
+**EXISTING SOLUTIONS TO THE PROBLEM**
 
+
+1.	Compressor head:
+Compressor head is a project of Berline- based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a musician band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled via a MIDI sequencer. The instrument played by them is Guitar.
+
+ ![](http://media2.s-nbcnews.com/i/MSNBC/Components/Video/__NEW/x_lon_compressor_151113.jpg)
+
+2.	Don Cuco El Guapo:
+Don Cuco El Guapo is a pianist robot designed and built at the department of microelectronics of the Universidad Autonoma de Puebla(UAP), Mexico in 1992. The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall (6'5") and weighs 130 kg (290 lb).  Don Cuco is capable of reading musical scores and play the music on a piano.
+
+![](http://static.betazeta.com/www.fayerwayer.com/up/2010/09/cucoguapo.jpg)
+ 
+3.	Haile:
+Haile is a robot percussionist developed by the Georgia Institute of Technology that listens to the music in real time and creates an accompanying beat. The robot was designed in 2006 by Georgia Tech’s professor of musical technology, Gill Weinberg. Haile "listens" through a microphone mounted on the drum and analyzes the sound, separating it into beats, rhythms, pitches and several other qualities. Haile was also the first robot to create an acoustic percussion experience rather than play music through speakers.
+
+![](https://i0.wp.com/makezine.com/wp-content/uploads/2008/11/moe_drumbot.jpg?resize=1200%2C670&strip=all&ssl=1)
+   
+4.	Toyota Partner Robots:
+The Toyota Partner Robots are a series of humanoid robots developed by Toyota. They debuted playing music on drums and trumpets at the 2005 World EXPO in Aichi, Japan. There are 5 robots in all, most of which have different movement systems. In July 2009, Toyota released a video of the running and standing skills of their partner robot. The robot reaches 7 km/hour, however walking and running can only be achieved on flat surfaces. In 2017, Toyota released its third-generation of humanoid robots, T-HR3, which will be used in space travel.
+ 
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Toyota_Robot_at_Toyota_Kaikan.jpg/640px-Toyota_Robot_at_Toyota_Kaikan.jpg)
+
+
+5.	The Trons:
+The Trons are a New Zealand self-playing robot band created by the musician Greg Locke. The band consists of four robots, created from scratch using a variety of spare parts and electronic equipments, and is based in Hamilton. The robots are made from a combination of scrap parts and more complex equipment and are controlled via a computer using a "top-secret" software package. The use of "flimsy material" makes the robots' actions similar to that of a human to create human-like music.
+
+![](https://i.ytimg.com/vi/c2JChnwv2Ws/hqdefault.jpg)
+
+**DIY PROJECTS**
+
+•	Xylophone Robot
+
+https://www.instructables.com/id/Xylophone-Robot/
+
+•	Copper Pipe Glockenspiel
+
+https://www.instructables.com/id/Copper-pipe-glockenspiel/
+
+•	The Palm Piano
+
+https://www.instructables.com/id/The-Palm-Piano/
