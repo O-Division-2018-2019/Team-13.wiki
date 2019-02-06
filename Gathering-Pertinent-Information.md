@@ -13,19 +13,19 @@ Recognizing the music is not just about note production, but also about communic
 
 ⦁	Robot musician
 
-           https://youtu.be/oMFUqMApfnY
+https://youtu.be/oMFUqMApfnY
 
 The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trompet not a sound recorded.
 
 ⦁	Midi Xylophone built from scrap
 
-          https://www.youtube.com/watch?v=ComzJ87qTps
+https://www.youtube.com/watch?v=ComzJ87qTps
 
 The tubes are all scrap, bits of bicycle, handrails, aluminum tube etc. Each tube had to tuned individually. It's controlled by 3 PIC microcontrollers programmed in assembly. That's an astute observation about the timing, it's a little tricky. The playing of each note was delayed by 1/2 second in order to give it time to 'look ahead' and position the sticks, it receives standard MIDI data not modified in any way to help it play. Still don’t always work, and any other instruments controlled by the same MIDI controller have to also have the same delay.﻿
 
 ⦁	Xylophone robot
 
-           https://youtu.be/Isv2LMkVfgs
+https://youtu.be/Isv2LMkVfgs
 
 ⦁	MUSIC MACHIN3 – A LEGO jukebox
 
