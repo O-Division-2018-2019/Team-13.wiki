@@ -1,15 +1,15 @@
-**NEED STATEMENT**
+# **NEED STATEMENT**
 
  For an upcoming event KLE TECH there is a need for robot which can play musical instruments to entertain the audience.
 
-**PERTINENT INFORMATION**
+# **PERTINENT INFORMATION**
 
 
-**INTRODUCTION**
+## **INTRODUCTION**
 
 Recognizing the music is not just about note production, but also about communicating with the band members and the audiences. These robot need to be made using a combination of techniques from animation, architecture, motion design and mechanical engineering. Instead of lifelong training, these robots rely on complex algorithms to identify tempo, beats, chord progressions and melodic dissonance and consonance. This project, therefore, aims to combine human creativity, emotion and aesthetic judgment with an algorithmic computational capability of computer, allowing human and artificial players to cooperate and build off each other’s ideas.
 
-**SOURSES OF INFORMATION** 
+## **SOURSES OF INFORMATION** 
 
 ⦁	Robot musician
 
@@ -37,36 +37,36 @@ https://www.lego.com/en-us/mindstorms/videos/machin3-b99753b03d614e75951558a15a6
  The music box has 1 P-Brick, 1 large motor and 4 color sensors. To get the machine going, you need to choose an object and place it in the mount on the motor. When it’s in place, you rotate the object and keep going and release, for it to automatically begin to unwind. While it unwinds, a music clip plays! To play a different clip, choose another object! 
 
 
-**EXISTING SOLUTIONS TO THE PROBLEM**
+## **EXISTING SOLUTIONS TO THE PROBLEM**
 
 
-1.	Compressor head:
+**1.**	**Compressor head:**
 Compressor head is a project of Berline- based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a musician band that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled via a MIDI sequencer. The instrument played by them is Guitar.
 
  ![](http://media2.s-nbcnews.com/i/MSNBC/Components/Video/__NEW/x_lon_compressor_151113.jpg)
 
-2.	Don Cuco El Guapo:
+**2.**	**Don Cuco El Guapo:**
 Don Cuco El Guapo is a pianist robot designed and built at the department of microelectronics of the Universidad Autonoma de Puebla(UAP), Mexico in 1992. The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall (6'5") and weighs 130 kg (290 lb).  Don Cuco is capable of reading musical scores and play the music on a piano.
 
 ![](http://static.betazeta.com/www.fayerwayer.com/up/2010/09/cucoguapo.jpg)
  
-3.	Haile:
+**3.**	**Haile:**
 Haile is a robot percussionist developed by the Georgia Institute of Technology that listens to the music in real time and creates an accompanying beat. The robot was designed in 2006 by Georgia Tech’s professor of musical technology, Gill Weinberg. Haile "listens" through a microphone mounted on the drum and analyzes the sound, separating it into beats, rhythms, pitches and several other qualities. Haile was also the first robot to create an acoustic percussion experience rather than play music through speakers.
 
 ![](https://i0.wp.com/makezine.com/wp-content/uploads/2008/11/moe_drumbot.jpg?resize=1200%2C670&strip=all&ssl=1)
    
-4.	Toyota Partner Robots:
+**4.**	**Toyota Partner Robots:**
 The Toyota Partner Robots are a series of humanoid robots developed by Toyota. They debuted playing music on drums and trumpets at the 2005 World EXPO in Aichi, Japan. There are 5 robots in all, most of which have different movement systems. In July 2009, Toyota released a video of the running and standing skills of their partner robot. The robot reaches 7 km/hour, however walking and running can only be achieved on flat surfaces. In 2017, Toyota released its third-generation of humanoid robots, T-HR3, which will be used in space travel.
  
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Toyota_Robot_at_Toyota_Kaikan.jpg/640px-Toyota_Robot_at_Toyota_Kaikan.jpg)
 
 
-5.	The Trons:
+**5.**	**The Trons:**
 The Trons are a New Zealand self-playing robot band created by the musician Greg Locke. The band consists of four robots, created from scratch using a variety of spare parts and electronic equipments, and is based in Hamilton. The robots are made from a combination of scrap parts and more complex equipment and are controlled via a computer using a "top-secret" software package. The use of "flimsy material" makes the robots' actions similar to that of a human to create human-like music.
 
 ![](https://i.ytimg.com/vi/c2JChnwv2Ws/hqdefault.jpg)
 
-**DIY PROJECTS**
+## **DIY PROJECTS**
 
 •	Xylophone Robot
 
@@ -84,9 +84,9 @@ https://www.instructables.com/id/The-Palm-Piano/
 
 https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/ 
 
-### Components used
+ ## **COMPONENTS USED**
 
-|Sl.No|Components Used|Mechanism/Working Principle|
+|SL.NO.|COMPONENTS USED|MECHANISM/WORKING PRINCIPLE|
 |-------|-------------------------|----------------------------------------|
 |1|Arduino(Electronic)|ATmega328 IC|
 |2|Servo Motor(Electrical)|Pulse with Signals|
@@ -95,17 +95,17 @@ https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/
 |5|DC Motor(Electrical)|Electromagnetic Induction|
 |6|Robot Arm(Mechanical)|Structural Support|
 
-### Working Principle
+## **WORKING PRINCIPLE**
 
-DC Motor:Working Principle of a DC Motor.A motor is an electrical machine which converts electrical energy into mechanical energy.The principle of working of a DC motor is that “Whenever a current carrying conductor placed in a magnetic field,it experiences a mechanical force”.
+**DC Motor:** Working Principle of a DC Motor.A motor is an electrical machine which converts electrical energy into mechanical energy.The principle of working of a DC motor is that “Whenever a current carrying conductor placed in a magnetic field,it experiences a mechanical force”.
 
-Arduino:The Arduino is a board is a microcontroller based on the ATmega328.It has 14 digit input/output pins in which 6 can be used as PWM outputs,a 16MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs,a power jack and a reset button.This contains all the required support needed for microcontroller.
+**Arduino:** The Arduino is a board is a microcontroller based on the ATmega328.It has 14 digit input/output pins in which 6 can be used as PWM outputs,a 16MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs,a power jack and a reset button.This contains all the required support needed for microcontroller.
 
-Servo Motor:A servo motor is an electrical device which can push or rotate an object with high precision.If you want to rotate an object at some specific angles or distance,then you use a servo motor.It is just made up of the simple motor which runs through servo mechanism.If the motor is used is DC powered then it is called DC Servo Motor and if it is AC powered then it is called AC Servo Motor.We can get a very high torque servo motor in small and lightweight packages.Due to these features,they are being used in many applications like a toy car.
+**Servo Motor:** A servo motor is an electrical device which can push or rotate an object with high precision.If you want to rotate an object at some specific angles or distance,then you use a servo motor.It is just made up of the simple motor which runs through servo mechanism.If the motor is used is DC powered then it is called DC Servo Motor and if it is AC powered then it is called AC Servo Motor.We can get a very high torque servo motor in small and lightweight packages.Due to these features,they are being used in many applications like a toy car.
 
-Battery:A  battery is a device which consists of a various voltaic cells.Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations.One half-cell includes electrolyte and the electrode to which anions move, i.e.the anode or negative electrode;the other half-cell includes electrolyte and the electrode to which cations move,i.e.the cathode or positive electrode.  
+**Battery:** A  battery is a device which consists of a various voltaic cells.Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations.One half-cell includes electrolyte and the electrode to which anions move, i.e.the anode or negative electrode;the other half-cell includes electrolyte and the electrode to which cations move,i.e.the cathode or positive electrode.  
 
-**DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
+## **DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
 
 **1. SHIMON AND FRIENDS**
 
@@ -125,15 +125,15 @@ The robot can be programmed using IOS device. The app asks you to play certain n
 
 ![](https://i.ytimg.com/vi/WrrMneHsc6Y/maxresdefault.jpg)
 
-**Estimation of the approximate cost of the current solution**
+## **ESTIMATION OF THE APPROXIMATE COST OF THE CURRENT SOLUTION**
 
 Here is the approximate calculation of amount required for our project
 
-|       components    |  Quantity    | Amount |
+|     **COMPONENTS**    |**QUANTITY**   | **AMOUNT** |
 |---------------------|--------------|--------|
-|Audino               |   1          |  900   |
+|Arduino              |   1          |  900   |
 |Servo motors         |   5          |    2500|
 |IR sensor            | 1            | 100    |
 |Resistors            | 1            |  50    | 
-|other small components | --         |  1000  |
-|amount                |              |   Rs.4550|
+|Other small components | --         |  1000  |
+|Amount                |              |   Rs.4550|
