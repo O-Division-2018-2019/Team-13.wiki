@@ -1,11 +1,12 @@
-                                      Problem Defination
-  Designers:
+                                                     
+# PROBLEM DEFINITION
+**Designers:**
 
-1.Clients:Musical Organisations
+1.**Clients**: Musical Organisations
 
-2.Developers:
+2.**Developers**:
    
-   |    Questions such as                            |   This question helps the designer to   |     Answers           |
+   |   **Questions such as**|  **This question helps the designer to**   |     **Answers** |
    |-------------------------------------------------|-----------------------------------------|-----------------------|
    | 1. How many instruments should the robot play?  |  Establish client's objectives          | One instrument
    | 2. Which instrument it should play?             |  Establish client's objectives          | Xylophone
@@ -28,13 +29,13 @@
  | Observation and from Lit.survey         |      Requirements            |
  |-----------------------------------------|------------------------------| 
  |  1.Based on the cost of competing products| Cost of the machine should not exceed Rs.5000
- |  2.The robot should play music for an event in KLETECH | Robot should play music suitable for the age group of 15-25 years
+ |  2.The robot should play music for an even in KLE TECH | Robot should play music suitable for the age group of 15-25 years
  | 3.The robot should be easy to move       |   Robot should have wheels
- | 4. The activites of robot should be controlled from a remote distance | Robot design must be semi-automactic 
+ | 4. The activities of robot should be controlled from a remote distance | Robot design must be semi-automatic 
 
-1.1 Identify client's objectives
+### 1.1 Identify client's objectives
 
-Step 1: Prepare a list of design objectives
+**Step 1**: Prepare a list of design objectives
 
 |SL.NO.|OBJECTIVES|
 |------|----------|
@@ -43,7 +44,7 @@ Step 1: Prepare a list of design objectives
 |03|Robot should be affordable|
 |04|Robot should be safe|
 
-1.2 Prioritize the identified design objectives
+### 1.2 Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
@@ -54,19 +55,19 @@ Priority among various objectives is set through a technique called Pair-wise Co
 |**USER-FRIENDLY**|1|1|-|1|3|
 |**AFFORDABLE**|0|0|0|-|0|
 
-Rank the objectives in order of decreasing value of importance and the list is
+**Rank the objectives in order of decreasing value of importance and the list is**
 1. User friendly
 1. Serves the purpose
 1. Safety
 1. Affordable
 
-### Problem defination version1.1
+### Problem definition version 1.1
 Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose.
 
-### Problem defination version1.2
-Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The battery capacity should be of 9V.
+### Problem definition version 1.2
+Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The battery capacity should be of 9 V.
 
-### Problem defination version1.3
-Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The battery capacity should be of 9V and moves easily on wheels from one place to another.The cost of the Robot should be around Rs.5000 with cost of each component not exceeding Rs.350. 
+### Problem definition version 1.3
+Design a safe and user friendly Robot Musician which plays Xylophone for Entertaining the people of age group 15-25 years.The semi-automatic robot should work on a battery of 9 V and should move easily on wheels from one place to another. The cost of the robot should be around Rs.5000 with cost of each component not exceeding Rs.350.
 
 
