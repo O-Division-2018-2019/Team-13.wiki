@@ -82,7 +82,28 @@ https://www.instructables.com/id/The-Palm-Piano/
 
 •	Single octave Xylophone
 
-https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/
+https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/ 
+
+### Components used
+
+|Sl.No|Components Used|Mechanism/Working Principle|
+|-------|-------------------------|----------------------------------------|
+|1|Arduino(Electronic)|ATmega328 IC|
+|2|Servo Motor(Electrical)|Pulse with Signals|
+|3|Battery(Electrical)|Electrochemical Phenomenon|
+|4|Infrared Sensor(Electrical)|Infrared Radiation|
+|5|DC Motor(Electrical)|Electromagnetic Induction|
+|6|Robot Arm(Mechanical)|Structural Support|
+
+### Working Principle
+
+DC Motor:Working Principle of a DC Motor.A motor is an electrical machine which converts electrical energy into mechanical energy.The principle of working of a DC motor is that “Whenever a current carrying conductor placed in a magnetic field,it experiences a mechanical force”.
+
+Arduino:The Arduino is a board is a microcontroller based on the ATmega328.It has 14 digit input/output pins in which 6 can be used as PWM outputs,a 16MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs,a power jack and a reset button.This contains all the required support needed for microcontroller.
+
+Servo Motor:A servo motor is an electrical device which can push or rotate an object with high precision.If you want to rotate an object at some specific angles or distance,then you use a servo motor.It is just made up of the simple motor which runs through servo mechanism.If the motor is used is DC powered then it is called DC Servo Motor and if it is AC powered then it is called AC Servo Motor.We can get a very high torque servo motor in small and lightweight packages.Due to these features,they are being used in many applications like a toy car.
+
+Battery:A  battery is a device which consists of a various voltaic cells.Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations.One half-cell includes electrolyte and the electrode to which anions move, i.e.the anode or negative electrode;the other half-cell includes electrolyte and the electrode to which cations move,i.e.the cathode or positive electrode.  
 
 **DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
 
