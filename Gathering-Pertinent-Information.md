@@ -103,3 +103,16 @@ The keys of this mechanical xylophone are made up of metal rather than wood.The 
 The robot can be programmed using IOS device. The app asks you to play certain notes on the xylophone using Bo’s robotic arm – say five blue notes and five pink ones. To do this you must program the robot to hammer down five times, move over a few spaces, and hammer down five more times.
 
 ![](https://i.ytimg.com/vi/WrrMneHsc6Y/maxresdefault.jpg)
+
+**Estimation of the approximate cost of the current solution**
+
+Here is the approximate calculation of amount required for our project
+
+|       components    |  Quantity    | Amount |
+|---------------------|--------------|--------|
+|Audino               |   1          |  900   |
+|Servo motors         |   5          |    2500|
+|IR sensor            | 1            | 100    |
+|Resistors            | 1            |  50    | 
+|other small components | --         |  1000  |
+|amount                |              |   Rs.4550|
