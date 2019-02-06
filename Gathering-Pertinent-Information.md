@@ -80,6 +80,10 @@ https://www.instructables.com/id/Copper-pipe-glockenspiel/
 
 https://www.instructables.com/id/The-Palm-Piano/
 
+•	Single octave Xylophone
+
+https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/
+
 **DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
 
 **1. SHIMON AND FRIENDS**
