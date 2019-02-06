@@ -1,7 +1,7 @@
                                      Problem definition
  Designers:
 
-1.clients:musical organisations
+1.clients:Guide 
 
 2.developers: 
    
