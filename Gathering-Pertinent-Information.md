@@ -79,3 +79,23 @@ https://www.instructables.com/id/Copper-pipe-glockenspiel/
 •	The Palm Piano
 
 https://www.instructables.com/id/The-Palm-Piano/
+
+**DIRECT SOLUTIONS AVAILABLE FOR THE NEED STATEMENT**
+
+**1. SHIMON AND FRIENDS**
+
+Shimon, the robotic marimba player, can listen to, understand, collaborate with, and surprise his human counterparts. Shimon uses artificial intelligence and creativity algorithms to push musical experiences and outcomes to uncharted domains. Once it had been fed the data it was able to use deep learning techniques to create two 30 second pieces of original music.
+
+![](https://i.ytimg.com/vi/0dOn-EvSPUs/maxresdefault.jpg)
+
+**2. MECHANICAL XYLOPHONE**
+
+The keys of this mechanical xylophone are made up of metal rather than wood.The rock parts of this instrument are the small pebbles that are launched at the keys. The aluminium keys were fabricated using a water jet cutter. The xylophone will be controlled by MIDI so it is possible to control it to using most common music composition software,e.g.Logic, Cubase or Ableton. This instrument was a part of The Rock Band, composed of instruments that make music with rocks by throwing them through the air, slapping them and making them vibrate. 
+
+![](https://cdn.instructables.com/F2D/PNI2/J08EB1C0/F2DPNI2J08EB1C0.LARGE.jpg?auto=webp&crop=3:2)
+
+**3. XYLOPHONE PLAYING ROBOT**
+
+The robot can be programmed using IOS device. The app asks you to play certain notes on the xylophone using Bo’s robotic arm – say five blue notes and five pink ones. To do this you must program the robot to hammer down five times, move over a few spaces, and hammer down five more times.
+
+![](https://i.ytimg.com/vi/WrrMneHsc6Y/maxresdefault.jpg)
