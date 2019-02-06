@@ -1,28 +1,28 @@
 # **NEED STATEMENT**
 
- For an upcoming event KLE TECH there is a need for robot which can play musical instruments to entertain the audience.
+ For an upcoming event in KLE TECH there is a need for robot which can play musical instruments to entertain the audience.
 
 # **PERTINENT INFORMATION**
 
 
 ## **INTRODUCTION**
 
-Recognizing the music is not just about note production, but also about communicating with the band members and the audiences. These robot need to be made using a combination of techniques from animation, architecture, motion design and mechanical engineering. Instead of lifelong training, these robots rely on complex algorithms to identify tempo, beats, chord progressions and melodic dissonance and consonance. This project, therefore, aims to combine human creativity, emotion and aesthetic judgment with an algorithmic computational capability of computer, allowing human and artificial players to cooperate and build off each other’s ideas.
+Recognizing the music is not just about note production, but also about communicating with the band members and the audiences. These robot musicians need to be made using a combination of techniques from animation, architecture, motion design and mechanical engineering. Instead of lifelong training, these robots rely on complex algorithms to identify tempo, beats, chord progressions and melodic dissonance and consonance. This project, therefore, aims to combine human creativity, emotion and aesthetic judgment with an algorithmic computational capability of computer, allowing human and artificial players to cooperate and build off each other’s ideas.
 
-## **SOURSES OF INFORMATION** 
+## **SOURCES OF INFORMATION** 
 
 ⦁	Robot musician
 
 https://youtu.be/oMFUqMApfnY
 
-The Toyota's Robot in Nagoya. Robot mouth's makes a blow, also, the creators needed to sincronice the movements of the fingers with the blow in order to achieve the tune. It is a real trompet not a sound recorded.
+The Toyota's Robot in Nagoya. Robot's mouth makes a blow, also, the creators needed to synchronize the movements of the fingers with the blow in order to achieve the tune. It is a real trumpet not a sound recorded.
 
 
 ⦁	Midi Xylophone built from scrap
 
 https://www.youtube.com/watch?v=ComzJ87qTps
 
-The tubes are all scrap, bits of bicycle, handrails, aluminum tube etc. Each tube had to tuned individually. It's controlled by 3 PIC microcontrollers programmed in assembly. That's an astute observation about the timing, it's a little tricky. The playing of each note was delayed by 1/2 second in order to give it time to 'look ahead' and position the sticks, it receives standard MIDI data not modified in any way to help it play. Still don’t always work, and any other instruments controlled by the same MIDI controller have to also have the same delay.﻿
+The tubes are all scrap, bits of bicycle, handrails, aluminum tube etc. Each tube had to be tuned individually. It's controlled by 3 PIC micro controllers programmed in assembly. That's an astute observation about the timing, it's a little tricky. The playing of each note here was delayed by 1/2 second in order to give it time to 'look ahead' and position the sticks, it receives standard MIDI data not modified in any way to help it play. Still they don’t always work, and any other instrument controlled by the same MIDI controller has to also have the same delay.﻿
 
 •	Arduino Powered Cool Xylo 
 
@@ -47,7 +47,7 @@ Compressor head is a project of Berline- based artist Frank Barnes and collabora
 **FIG 1: COMPRESSOR HEAD**
 
 **2.**	**Don Cuco El Guapo:**
-Don Cuco El Guapo is a pianist robot designed and built at the department of microelectronics of the Universidad Autonoma de Puebla(UAP), Mexico in 1992. The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall (6'5") and weighs 130 kg (290 lb).  Don Cuco is capable of reading musical scores and play the music on a piano.
+Don Cuco El Guapo is a pianist robot designed and built at the department of microelectronics of the University Autonoma de Puebla(UAP), Mexico in 1992. The exterior of the robot was designed by sculptor Gloria Erika Weimer and is made of a crystal clear plastic, its body is 1.97 m tall (6'5") and weighs 130 kg (290 lb).  Don Cuco is capable of reading musical scores and play the music on a piano.
 
 ![](http://static.betazeta.com/www.fayerwayer.com/up/2010/09/cucoguapo.jpg)
 
@@ -98,7 +98,7 @@ https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/
 |-------|-------------------------|----------------------------------------|
 |1|Arduino (Electronic)|ATmega328 IC|
 |2|Servo Motor (Electrical)|Pulse with Signals|
-|3|Battery (Electrical)|Electrochemical Phenomenon|
+|3|Battery (Electrical)|Electro chemical Phenomenon|
 |4|Infrared Sensor (Electrical)|Infrared Radiation|
 |5|DC Motor (Electrical)|Electromagnetic Induction|
 |6|Robot Arm (Mechanical)|Structural Support|
@@ -108,7 +108,7 @@ https://www.instructables.com/id/How-to-Make-a-Single-Octave-Xylophone/
 
 **DC Motor:** Working Principle of a DC Motor.A motor is an electrical machine which converts electrical energy into mechanical energy.The principle of working of a DC motor is that “Whenever a current carrying conductor placed in a magnetic field,it experiences a mechanical force”.
 
-**Arduino:** The Arduino is a board is a microcontroller based on the ATmega328.It has 14 digit input/output pins in which 6 can be used as PWM outputs,a 16MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs,a power jack and a reset button.This contains all the required support needed for microcontroller.
+**Arduino:** The Arduino is a board is a micro controller based on the ATmega328. It has 14 digit input/output pins in which 6 can be used as PWM outputs,a 16 MHz ceramic resonator,an ICSP header,a USB connection,6 analog inputs,a power jack and a reset button.This contains all the required support needed for micro controller.
 
 **Servo Motor:** A servo motor is an electrical device which can push or rotate an object with high precision.If you want to rotate an object at some specific angles or distance,then you use a servo motor.It is just made up of the simple motor which runs through servo mechanism.If the motor is used is DC powered then it is called DC Servo Motor and if it is AC powered then it is called AC Servo Motor.We can get a very high torque servo motor in small and lightweight packages.Due to these features,they are being used in many applications like a toy car.
 
