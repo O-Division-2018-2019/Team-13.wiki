@@ -31,3 +31,23 @@
  |  2.The robot should play music for an event in KLETECH | Robot should play music suitable for the age group of 15-25 years
  | 3.The robot should be easy to move       |   Robot should have wheels
  | 4. The activites of robot should be controlled from a remote distance | Robot design must be semi-automactic 
+
+1.1 Identify client's objectives
+
+Step 1: Prepare a list of design objectives
+
+|SL.NO.|OBJECTIVES|
+|------|----------|
+|01|Robot should play the instrument for entertainment purpose|
+|02|Robot should be user friendly|
+|03|Robot should be affordable|
+|04|Robot should be safe|
+
+1.2 Prioritize the identified design objectives
+
+Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
+
+|**OBJECTIVES**|ENTERTAINMENT PURPOSE|SAFETY|USER FRIENDLY|AFFORDABLE|SUM|
+|--------------|-----|----|----|---|---|
+|ENTERTAINMENT PURPOSE|-|1|0|1|2|
+|SAFETY|0|-|0|1|1|
