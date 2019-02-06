@@ -5,7 +5,7 @@
 
 2.developers:
    
-   |    Questions such as                            |   this question helps the designer to   |     Answers           |
+   |    Questions such as                            |   This question helps the designer to   |     Answers           |
    |-------------------------------------------------|-----------------------------------------|-----------------------|
    | 1. How many instruments should the robot play?  |  Establish client's objectives          | one instrument
    | 2. which instrument it should play?             |  Establish client's objectives          | Xylophone
@@ -22,4 +22,12 @@
    | 13.should it indicate lowering of batter  .     | Establish functions               |  no. it should not
    | 14.should it be movable.                         |Establish functions               |  yes,robot should move on wheels
 
-   
+
+**Obtain the information basic survey and customer interaction and arrive at requirements**
+
+ | Observation and from Lit.survey         |      Requirements            |
+ |-----------------------------------------|------------------------------| 
+ |  1.Based on the cost of competing products| cost of the machine should not exceed Rs.5000
+ |  2.The robot should play music for an event in KLETECH | Robot should play music suitable for the age group of 15-25 years
+ | 3.The robot should be easy to move       |   Robot should have wheels
+ | 4. The activites of robot should be controlled from a remote distance | Robot design must be semi-automactic 
