@@ -24,11 +24,11 @@ https://www.youtube.com/watch?v=ComzJ87qTps
 
 The tubes are all scrap, bits of bicycle, handrails, aluminum tube etc. Each tube had to tuned individually. It's controlled by 3 PIC microcontrollers programmed in assembly. That's an astute observation about the timing, it's a little tricky. The playing of each note was delayed by 1/2 second in order to give it time to 'look ahead' and position the sticks, it receives standard MIDI data not modified in any way to help it play. Still don’t always work, and any other instruments controlled by the same MIDI controller have to also have the same delay.﻿
 
+•	Arduino Powered Cool Xylo 
 
-⦁	Xylophone robot
+https://www.hackster.io/Netcamprojects/arduino-powered-player-pianos-and-player-xylophones-d4e36d
 
-https://youtu.be/Isv2LMkVfgs
-
+The 'Cool Xylo' uses a Mega 2560 port to strike the bells (the metal bars) of the Xylophone.The software uses the very basic Arduino sketch “Blink” to drive the solenoids. Budgeting $70 for a 30 key xylophone, the total cost of the “Cool Xylo” project is just over $200 while the “Baby Xylo” project with a $25 xylophone costs a little over $100.
 
 ⦁	MUSIC MACHIN3 – A LEGO jukebox
 
