@@ -1,9 +1,9 @@
-                                     Problem defination
+                                     Problem definition
  Designers:
 
 1.clients:musical organisations
 
-2.developers:
+2.developers: 
    
    |    Questions such as                            |   This question helps the designer to   |     Answers           |
    |-------------------------------------------------|-----------------------------------------|-----------------------|
