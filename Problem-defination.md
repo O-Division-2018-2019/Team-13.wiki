@@ -49,10 +49,10 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 |**OBJECTIVES**|ENTERTAINMENT PURPOSE|SAFETY|USER FRIENDLY|AFFORDABLE|SUM|
 |--------------|-----|----|----|---|---|
-|ENTERTAINMENT PURPOSE|-|1|0|1|2|
-|SAFETY|0|-|0|1|1|
-|USER-FRIENDLY|1|1|-|1|3|
-|AFFORDABLE|0|0|0|-|0|
+|**ENTERTAINMENT PURPOSE**|-|1|0|1|2|
+|**SAFETY**|0|-|0|1|1|
+|**USER-FRIENDLY**|1|1|-|1|3|
+|**AFFORDABLE**|0|0|0|-|0|
 
 Rank the objectives in order of decreasing value of importance and the list is
 1. User friendly
