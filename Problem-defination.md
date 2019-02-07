@@ -62,7 +62,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 1. Affordable
 
 ### Problem definition version 1.1
-Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose.
+Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose that is affordable.
 
 ### 1.3 Identify the constraints
 1. Budget of Rs. 5000
