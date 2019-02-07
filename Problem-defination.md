@@ -2,9 +2,9 @@
 # PROBLEM DEFINITION
 **Designers:**
 
-1.**Clients**: Musical Organisations
+1.**Clients**: Yash Jain,Shriranga Kulkarni 
 
-2.**Developers**:
+2.**Developers**: Vrushali M S , Srushti S
    
    |   **Questions such as**|  **This question helps the designer to**   |     **Answers** |
    |-------------------------------------------------|-----------------------------------------|-----------------------|
