@@ -64,10 +64,16 @@ Priority among various objectives is set through a technique called Pair-wise Co
 ### Problem definition version 1.1
 Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose.
 
+### 1.3 Identify the constraints
+1. Budget of Rs. 5000
+2. Age group of 15-25 years
+3. Size should not exceed 3 feet
+
+
 ### Problem definition version 1.2
-Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The battery capacity should be of 9 V.
+Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The height of the robot should be around 3 feet.
 
 ### Problem definition version 1.3
-Design a safe and user friendly Robot Musician which plays Xylophone for Entertaining the people of age group 15-25 years.The semi-automatic robot should work on a battery of 9 V and should move easily on wheels from one place to another. The cost of the robot should be around Rs.5000 with cost of each component not exceeding Rs.350.
+Design a safe and user friendly Robot Musician which plays Xylophone with background music for entertaining the people of age group 15-25 years.The semi-automatic robot should work on a battery  and should move easily on wheels from one place to another.Height of the robot should be 3 feet and cost of the robot should be around Rs.5000 with cost of each component not exceeding Rs.350.
 
 
