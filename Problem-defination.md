@@ -2,27 +2,27 @@
 # PROBLEM DEFINITION
 **Designers:**
 
-1.**Clients**: Yash Jain,Shriranga Kulkarni 
+1.**Clients**: Yash Jain, Shriranga Kulkarni 
 
 2.**Developers**: Vrushali M S , Srushti S
    
-   |   **Questions such as**|  **This question helps the designer to**   |     **Answers** |
-   |-------------------------------------------------|-----------------------------------------|-----------------------|
-   | 1. How many instruments should the robot play?  |  Establish client's objectives          | One instrument
-   | 2. Which instrument it should play?             |  Establish client's objectives          | Xylophone
-   | 3. For what purpose will the robot be used?     |  Establish client's objectives          | Entertainment purpose
-   | 4.In what way should the robot be designed ?    |  Establish client's objectives          | In a safe and user-friendly way
-   | 5.What is the budget?                           |  Identify constraints                   | Around Rs.5000
-   | 6.What should be the size of the robot?         |  Identify constraints                   |3 ft high,1 ft wide & 1 ft in length|
-   | 7.What should be the weight of the robot?|Identify Constraints|Weight should not exceed 3 Kg|
-   | 8.How many keys should the Xylophone have?        |  Identify constraints                   | 13 keys/plates|
-|9. What are the dimensions of each key of the Xylophone?|Identify constraints|1.5 inch length, 0.01 inch thickness|
-   | 10. Should there be any background music ?      |  Establish functions                    | Yes,the robot should play background music.
-   | 11.Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be semi-automatic
-   | 12.     what should be used to play background music ?     |  Establish functions               | Pendrive enabled standard speakers.
-   | 13.Should it indicate lowering of battery?     | Establish functions               |  No, it should not
-   | 14.Should it be movable?                         |Establish functions               |  Yes,robot should move on wheels|
-  |15.What other features should the robot have?| Establish functions| Visual entertainment in the form of LED lights|
+   |**Sl.No.**|   **Questions such as**|  **This question helps the designer to**   |     **Answers** |
+   |----------|--------------------------------------|-----------------------------------------|-----------------------|
+   | 01| How many instruments should the robot play?  |  Establish client's objectives          | One instrument
+   | 02| Which instrument it should play?             |  Establish client's objectives          | Xylophone
+   | 03| For what purpose will the robot be used?     |  Establish client's objectives          | Entertainment purpose
+   | 04| In what way should the robot be designed ?    |  Establish client's objectives          | In a safe and user-friendly way
+   | 05| What is the budget?                           |  Identify constraints                   | Around Rs.5000
+   | 06| What should be the size of the robot?         |  Identify constraints                   |less than 3 ft high,1 ft wide & 1 ft in length|
+   | 07| What should be the weight of the robot?|Identify Constraints|Weight should not exceed 3 Kg|
+   | 08| How many keys should the Xylophone have?        |  Identify constraints                   | 13 keys/plates|
+|09| What are the dimensions of each key of the Xylophone?|Identify constraints|1.5 inch length, 0.01 inch thickness|
+   | 10| Should there be any background music ?      |  Establish functions                    | Yes,the robot should play background music.
+   | 11| Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be semi-automatic
+   | 12| What should be used to play background music ?     |  Establish functions               | Pendrive enabled standard speakers.
+   | 13| Should it indicate lowering of battery?     | Establish functions               |  No, it should not
+   | 14| Should it be movable?                         |Establish functions               |  Yes,robot should move on wheels|
+  |15| What other features should the robot have?| Establish functions| Visual entertainment in the form of LED lights|
 
 
 **Obtain the information basic survey and customer interaction and arrive at requirements**
@@ -30,7 +30,7 @@
  | Observation and from Lit.survey         |      Requirements            |
  |-----------------------------------------|------------------------------| 
  |  1.Based on the cost of competing products| Cost of the machine should not exceed Rs.5000
- |  2.The robot should play music for an even in KLE TECH | Robot should play music suitable for the age group of 15-25 years
+ |  2.The robot should play music for an even in KLE TECH | Robot should be able to entertain the people by playing music|
  | 3.The robot should be easy to move       |   Robot should have wheels
  | 4. The activities of robot should be controlled from a remote distance | Robot design must be semi-automatic 
 
@@ -43,6 +43,7 @@
 |01|Robot should play the instrument for entertainment purpose|
 |02|Robot should play a Xylophone|
 |03|Robot should be cheaper than existing solution in the market|
+|04|Robot should be convenient to use| 
 
 
 ### 1.2 Prioritize the identified design objectives
@@ -74,7 +75,7 @@ Design a user friendly Robot Musician which plays Xylophone for Entertainment pu
 
 
 ### Problem definition version 1.2
-Design a user friendly Robot Musician which plays Xylophone with 13 keys to Entertain people. Each key should be 1.5 inches in length and 0.01 in thickness. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.
+Design a user friendly Robot Musician which plays Xylophone with 13 keys to Entertain people that is cheap. Each key should be 1.5 inches in length and 0.01 in thickness. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.
 
 ### Identify the functions
 1. Semi-automatic robot
@@ -85,6 +86,6 @@ Design a user friendly Robot Musician which plays Xylophone with 13 keys to Ente
 
 
 ### Problem definition version 1.3
-Design a user friendly Robot Musician which plays Xylophone with 13 keys to entertain the people.Each key should be 1.5 inches in length and 0.01 in thickness.The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg. The semi-automatic robot should move easily on wheels from one place to another.There should be a facility for adding background music through pen drive and it should also provide visual entertainment in the form of LED lightning. 
+Design a user friendly Robot Musician which plays Xylophone with 13 keys to entertain the people that is cheap.Each key should be 1.5 inches in length and 0.01 in thickness.The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg. The semi-automatic robot should move easily on wheels from one place to another.There should be a facility for adding background music through pen drive and it should also provide visual entertainment in the form of LED lightning. 
 
 
