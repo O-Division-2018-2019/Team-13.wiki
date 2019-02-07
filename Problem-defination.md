@@ -16,8 +16,8 @@
    | 6.What should be the size of the robot?         |  Identify constraints                   |  2-3ft
    | 7.What materials should be used ?               |  Identify constraints                   |  The given materials with the cost of each component not  exceeding Rs.350
    | 8.For what age group will the robot be used.    |  Identify constraints                   | For age group of 15-20 years
-   | 9.What should be the battery capacity?          |  Identify constraints                   | 9V battery should be used
-   | 10. Should there be any background music .      |  Establish functions                    | Yes,the robot should play background music.
+   | 9.How many number of keys should the Xylophone have?        |  Identify constraints                   | 13 keys/plates
+   | 10. Should there be any background music ?      |  Establish functions                    | Yes,the robot should play background music.
    | 11.Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be semi-automatic
    | 12.     what should be used to play background music ?     |  Establish functions               | Pendrive enabled standard speakers.
    | 13.Should it indicate lowering of battery  .     | Establish functions               |  No, it should not
@@ -68,12 +68,13 @@ Design a safe and user friendly Robot Musician which plays Xylophone for Enterta
 1. Budget of Rs. 5000
 2. Age group of 15-25 years
 3. Size should not exceed 3 feet
+4. Number of keys on the Xylophone should be 13
 
 
 ### Problem definition version 1.2
-Design a safe and user friendly Robot Musician which plays Xylophone for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The height of the robot should be around 3 feet.
+Design a safe and user friendly Robot Musician which plays Xylophone with 13 keys for Entertainment purpose for age group of 15-25 years.The cost of each component should not exceed Rs.350 and the budget should be around Rs.5000.The height of the robot should be around 3 feet.
 
 ### Problem definition version 1.3
-Design a safe and user friendly Robot Musician which plays Xylophone with background music for entertaining the people of age group 15-25 years.The semi-automatic robot should work on a battery  and should move easily on wheels from one place to another.Height of the robot should be 3 feet and cost of the robot should be around Rs.5000 with cost of each component not exceeding Rs.350.
+Design a safe and user friendly Robot Musician which plays Xylophone with 13 keys for entertaining the people of age group 15-25 years.The semi-automatic robot should move easily on wheels from one place to another.There should be a facility for adding background music through pen drive. Height of the robot should be 3 feet and cost of the robot should be around Rs.5000 with cost of each component not exceeding Rs.350.
 
 
