@@ -17,9 +17,9 @@
    | 7.What materials should be used ?               |  Identify constraints                   |  The given materials with the cost of each component not  exceeding Rs.350
    | 8.For what age group will the robot be used.    |  Identify constraints                   | For age group of 15-20 years
    | 9.What should be the battery capacity?          |  Identify constraints                   | 9V battery should be used
-   | 10.Should the robot work on battery?            |  Establish functions                    | Yes,the robot should work on battery.
+   | 10. Should there be any background music .      |  Establish functions                    | Yes,the robot should play background music.
    | 11.Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be semi-automatic
-   | 12.Should there be any background music .           |  Establish functions               | Yes,there must be a background music
+   | 12.     what should be used to play background music ?     |  Establish functions               | Pendrive enabled standard speakers.
    | 13.Should it indicate lowering of battery  .     | Establish functions               |  No, it should not
    | 14.Should it be movable.                         |Establish functions               |  Yes,robot should move on wheels
 
@@ -57,7 +57,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 
 **Rank the objectives in order of decreasing value of importance and the list is**
 1. User friendly
-1. Serves the purpose
+1. Serves the purpose (should play xylophone)
 1. Safety
 1. Affordable
 
