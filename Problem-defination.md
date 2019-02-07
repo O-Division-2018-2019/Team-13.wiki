@@ -20,7 +20,7 @@
    | 10.Should the robot work on battery?            |  Establish functions                    | Yes,the robot should work on battery.
    | 11.Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be semi-automatic
    | 12.Should there be any background music .           |  Establish functions               | Yes,there must be a background music
-   | 13.Should it indicate lowering of batter  .     | Establish functions               |  No, it should not
+   | 13.Should it indicate lowering of battery  .     | Establish functions               |  No, it should not
    | 14.Should it be movable.                         |Establish functions               |  Yes,robot should move on wheels
 
 
