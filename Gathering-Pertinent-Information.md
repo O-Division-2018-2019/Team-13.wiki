@@ -140,9 +140,9 @@ Here is the approximate calculation of amount required for our project
 
 |     **COMPONENTS**    |**QUANTITY**   | **AMOUNT** |
 |---------------------|--------------|--------|
-|Arduino              |   1          |  900   |
-|Servo motors         |   5          |    2500|
-|IR sensor            | 1            | 100    |
-|Resistors            | 1            |  50    | 
-|Other small components | --         |  1000  |
-|Amount                |              |   Rs.4550|
+|Arduino              |   1          |  930   |
+|Servo motors         |   5          |    850|
+|IR sensor            | 1            | 60    |
+|Resistors            | 10           |  35    | 
+|Other small components | --         |  2000  |
+|Amount                |              |   Rs.3875|
