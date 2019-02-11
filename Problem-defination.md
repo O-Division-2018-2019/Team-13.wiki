@@ -9,7 +9,7 @@
    |**Sl.No.**|   **Questions such as**|  **This question helps the designer to**   |     **Answers** |
    |----------|--------------------------------------|-----------------------------------------|-----------------------|
    | 01| How many instruments should the robot play?  |  Establish client's objectives          | One instrument
-   | 02| Which instrument it should play?             |  Establish client's objectives          | Xylophone
+   | 02| Which instrument should it play?             |  Establish client's objectives          | Xylophone
    | 03| For what purpose will the robot be used?     |  Establish client's objectives          | Entertainment purpose
    | 04| In what way should the robot be designed ?    |  Establish client's objectives          | In a safe and user-friendly way
    | 05| What is the budget?                           |  Identify constraints                   | Around Rs.5000
@@ -22,7 +22,7 @@
 |12|What other controls should be added to the robot?|Establish functions|There should be volume control facility and the tempo of the music should be moderate|
    | 13| Should it indicate lowering of battery?     | Establish functions               |  No, it should not
    | 14| Should it be portable?                         |Establish functions               |  Yes,the robot should be light weight to be portable|
-  |15| What other features should the robot have?| Establish functions| Visual entertainment in the form of LED lights|
+  |15| What other features should the robot have?| Establish functions| Visual entertainment in the form of LED lights and a light which indicates the active mode of the robot|
 
 
 **Obtain the information basic survey and customer interaction and arrive at requirements**
