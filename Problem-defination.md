@@ -78,12 +78,13 @@ Design a user friendly Robot Musician which plays Xylophone for Entertainment pu
 Design a user friendly Robot Musician which plays Xylophone with 13 keys to Entertain people that is cheap. Each key should be 1.5 inches in length and 0.01 in thickness. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.
 
 ### Identify the functions
-1. Semi-automatic robot
-2. Play background music
-3. Pendrive enabled standard speakers
-4. Provide visual entertainment in the form of LED lights
-5. It should move on wheels
-6. It should play more than one type of music
+1. The robot should be automatic
+2. It should play more than one type of music
+3. There should be volume adjustment facility
+4. The tempo of the music should be moderate
+5. Provide visual entertainment in the form of LED lights
+6. The robot should be portable  
+7. A bulb should indicate the activation of the robot
 
 
 ### Problem definition version 1.3
