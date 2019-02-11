@@ -83,6 +83,7 @@ Design a user friendly Robot Musician which plays Xylophone with 13 keys to Ente
 3. Pendrive enabled standard speakers
 4. Provide visual entertainment in the form of LED lights
 5. It should move on wheels
+6. It should play more than one type of music
 
 
 ### Problem definition version 1.3
