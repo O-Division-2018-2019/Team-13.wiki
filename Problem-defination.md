@@ -16,7 +16,7 @@
    | 06| What should be the size of the robot?         |  Identify constraints                   |less than 3 ft high,1 ft wide & 1 ft in length|
    | 07| What should be the weight of the robot?|Identify Constraints|Weight should not exceed 3 Kg|
    | 08| How many keys should the Xylophone have?        |  Identify constraints                   | 13 keys/plates|
-|09| What are the dimensions of each key of the Xylophone?|Identify constraints|1.5 inch length, 0.01 inch thickness|
+|09| What are the dimensions of the Xylophone?|Identify constraints|approx 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches|
    | 10| Should there be any background music ?      |  Establish functions                    | No,the robot should not play background music.
    | 11| Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be fully automatic|
 |12|What other controls should be added to the robot?|Establish functions|There should be volume control facility and the tempo of the music should be moderate|
@@ -45,41 +45,43 @@
 |03|Robot should be cheaper than existing solution in the market|
 |04|Robot should be convenient to use(User friendly)| 
 |05|Robot should play rhythmic and melodious music| 
-
+|06|Robot should be portable|
 
 ### 1.2 Prioritize the identified design objectives
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-|**OBJECTIVES**|**ENTERTAINMENT PURPOSE**|**RHYTHMIC AND MELODIOUS MUSIC**|**CHEAPER THAN EXISTING SOLUTIONS**|**USER FRIENDLY**|**PLAY XYLOPHONE**|**SUM**|
-|--------------|-----|----|----|---|---|---|
-|**ENTERTAINMENT PURPOSE**|-|1|1|0|1|3|
-|**RHYTHMIC AND MELODIOUS MUSIC**|0|-|1|0|0|1|
-|**CHEAPER THAN EXISTING SOLUTIONS**|0|0|-|0|0|0|
-|**USER-FRIENDLY**|1|1|1|-|1|4|
-|**PLAY XYLOPHONE**|0|1|1|0|-|2|
+|**OBJECTIVES**|**ENTERTAINMENT PURPOSE**|**RHYTHMIC AND MELODIOUS MUSIC**|**CHEAPER THAN EXISTING SOLUTIONS**|**USER FRIENDLY**|**PLAY XYLOPHONE**|**PORTABLE**|**SUM**|
+|--------------|-----|----|----|---|---|---|---|
+|**ENTERTAINMENT PURPOSE**|-|1|1|0|1|1|4|
+|**RHYTHMIC AND MELODIOUS MUSIC**|0|-|1|0|0|1|2|
+|**CHEAPER THAN EXISTING SOLUTIONS**|0|0|-|0|0|0|0|
+|**USER-FRIENDLY**|1|1|1|-|1|1|5|
+|**PLAY XYLOPHONE**|0|1|1|0|-|1|3|
+|**PORTABLE**|0|0|1|0|0|-|1|
 
 **Rank the objectives in order of decreasing value of importance and the list is**
 1. User friendly robot
 1. Serves the purpose of entertaining people
 1. Plays Xylophone
 1. Plays rhythmic and melodious music
+1. It should be portable(light weight)
 1. It is cheaper than the existing solutions
 
  
 ### Problem definition version 1.1
-Design a user friendly Robot Musician which plays Xylophone for Entertainment purpose that is cheap.
+Design a user friendly Robot Musician which plays rhythmic and melodious music with Xylophone for Entertainment purpose. It should be portable and cheaper than the existing solutions in the market.
 
 ### 1.3 Identify the constraints
 1. Budget of Rs. 5000
 2. Weight of the robot should be less than 3 Kg
 3. Height should be less than 3 ft, width should be 1 ft & length should be 1 ft
 4. Number of keys on the Xylophone should be 13
-5. The keys should be 1.5 inches in length and 0.01 inches in thickness.
+5. The dimensions of the Xylophone should be approx 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches
 
 
 ### Problem definition version 1.2
-Design a user friendly Robot Musician which plays Xylophone with 13 keys to Entertain people that is cheap. Each key should be 1.5 inches in length and 0.01 in thickness. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.
+Design a user friendly Robot Musician which plays rhythmic and melodious music with Xylophone having 13 keys to Entertain people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.
 
 ### Identify the functions
 1. The robot should be automatic
@@ -87,11 +89,10 @@ Design a user friendly Robot Musician which plays Xylophone with 13 keys to Ente
 3. There should be volume adjustment facility
 4. The tempo of the music should be moderate
 5. Provide visual entertainment in the form of LED lights
-6. The robot should be portable  
-7. A bulb should indicate the activation of the robot
+6. A bulb should indicate the activation of the robot
 
 
 ### Problem definition version 1.3
-Design a user friendly Robot Musician which plays Xylophone with 13 keys to entertain the people that is cheap.Each key should be 1.5 inches in length and 0.01 in thickness.The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg. The semi-automatic robot should move easily on wheels from one place to another.There should be a facility for adding background music through pen drive and it should also provide visual entertainment in the form of LED lightning. 
+Design a user friendly automatic Robot Musician which plays rhythmic and melodious music with Xylophone having 13 keys to entertain the people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches and the budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.It should have features like a bulb indicating its active mode, volume adjustability and play more than one type of music with moderate tempo.It should also provide visual entertainment in the form of LED lighting.
 
 
