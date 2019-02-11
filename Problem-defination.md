@@ -43,7 +43,7 @@
 |01|Robot should play the instrument for entertainment purpose|
 |02|Robot should play a Xylophone|
 |03|Robot should be cheaper than existing solution in the market|
-|04|Robot should be convenient to use| 
+|04|Robot should be convenient to use(User friendly)| 
 |05|Robot should play rhythmic and melodious music| 
 
 
@@ -51,19 +51,22 @@
 
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart(PCC)
 
-|**OBJECTIVES**|CHEAP|ENTERTAINMENT PURPOSE|USER FRIENDLY|PLAY XYLOPHONE|SUM|
-|--------------|-----|----|----|---|---|
-|**CHEAP**|-|0|0|0|0|
-|**ENTERTAINMENT PURPOSE**|1|-|0|1|2|
-|**USER-FRIENDLY**|1|1|-|1|3|
-|**PLAY XYLOPHONE**|1|0|0|-|1|
+|**OBJECTIVES**|**ENTERTAINMENT PURPOSE**|**RHYTHMIC AND MELODIOUS MUSIC**|**CHEAPER THAN EXISTING SOLUTIONS**|**USER FRIENDLY**|**PLAY XYLOPHONE**|**SUM**|
+|--------------|-----|----|----|---|---|---|
+|**ENTERTAINMENT PURPOSE**|-|1|1|0|1|3|
+|**RHYTHMIC AND MELODIOUS MUSIC**|0|-|1|0|0|1|
+|**CHEAPER THAN EXISTING SOLUTIONS**|0|0|-|0|0|0|
+|**USER-FRIENDLY**|1|1|1|-|1|4|
+|**PLAY XYLOPHONE**|0|1|1|0|-|2|
 
 **Rank the objectives in order of decreasing value of importance and the list is**
-1. User friendly
+1. User friendly robot
 1. Serves the purpose of entertaining people
-1. Play Xylophone
-1. Cheap
+1. Plays Xylophone
+1. Plays rhythmic and melodious music
+1. It is cheaper than the existing solutions
 
+ 
 ### Problem definition version 1.1
 Design a user friendly Robot Musician which plays Xylophone for Entertainment purpose that is cheap.
 
