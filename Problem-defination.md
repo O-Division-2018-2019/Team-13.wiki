@@ -65,7 +65,7 @@ Priority among various objectives is set through a technique called Pair-wise Co
 1. Serves the purpose of entertaining people
 1. Plays Xylophone
 1. Plays rhythmic and melodious music
-1. It should be portable(light weight)
+1. It should be portable
 1. It is cheaper than the existing solutions
 
  
