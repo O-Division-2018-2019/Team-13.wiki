@@ -17,11 +17,11 @@
    | 07| What should be the weight of the robot?|Identify Constraints|Weight should not exceed 3 Kg|
    | 08| How many keys should the Xylophone have?        |  Identify constraints                   | 13 keys/plates|
 |09| What are the dimensions of each key of the Xylophone?|Identify constraints|1.5 inch length, 0.01 inch thickness|
-   | 10| Should there be any background music ?      |  Establish functions                    | Yes,the robot should play background music.
-   | 11| Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be semi-automatic
-   | 12| What should be used to play background music ?     |  Establish functions               | Pendrive enabled standard speakers.
+   | 10| Should there be any background music ?      |  Establish functions                    | No,the robot should not play background music.
+   | 11| Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be fully automatic|
+|12|What other controls should be added to the robot?|Establish functions|There should be volume control facility and the tempo of the music should be moderate|
    | 13| Should it indicate lowering of battery?     | Establish functions               |  No, it should not
-   | 14| Should it be movable?                         |Establish functions               |  Yes,robot should move on wheels|
+   | 14| Should it be portable?                         |Establish functions               |  Yes,the robot should be light weight to be portable|
   |15| What other features should the robot have?| Establish functions| Visual entertainment in the form of LED lights|
 
 
@@ -29,10 +29,10 @@
 
  | Observation and from Lit.survey         |      Requirements            |
  |-----------------------------------------|------------------------------| 
- |  1.Based on the cost of competing products| Cost of the machine should not exceed Rs.5000
+ |  1.Based on the cost of competing products| Cost of the machine should not exceed Rs.5000|
  |  2.The robot should play music for an even in KLE TECH | Robot should be able to entertain the people by playing music|
- | 3.The robot should be easy to move       |   Robot should have wheels
- | 4. The activities of robot should be controlled from a remote distance | Robot design must be semi-automatic 
+ | 3.The robot should be potable      |   Robot should be light weight|
+ | 4.The robot should play and change the music on its own | The robot designed must be fully automatic |
 
 ### 1.1 Identify client's objectives
 
@@ -44,6 +44,7 @@
 |02|Robot should play a Xylophone|
 |03|Robot should be cheaper than existing solution in the market|
 |04|Robot should be convenient to use| 
+|05|Robot should play rhythmic and melodious music| 
 
 
 ### 1.2 Prioritize the identified design objectives
