@@ -18,8 +18,8 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |---|--|
 |1|It should be automatic|
 |2|Bulb indicating activation of the robot|
-|3|Provide visual entertainment|
-|4|Play more than one type of music|
+|3|Play more than one type of music|
+|4|Provide visual entertainment|
 
 ![](https://user-images.githubusercontent.com/47130798/52911881-ebf79080-32cf-11e9-9a98-d29b2aa548a7.PNG)
  
