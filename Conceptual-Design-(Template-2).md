@@ -23,6 +23,9 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
  
 # Glass Box
+
+![](https://user-images.githubusercontent.com/47130798/52911821-29a7e980-32cf-11e9-8b87-5cb0da1aedc6.PNG)
+
 # Morphological Chart
 |Sl. No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---|---|---|---|---|---|
@@ -33,3 +36,4 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |5|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Multiple stepper motor|Multiple rack and pinion mechanisms|Sliding mechanism|
 |6|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
 |7|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
+
