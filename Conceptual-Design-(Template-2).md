@@ -10,6 +10,8 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |2|Programs(Data)|Selection of particular music (Data)|
 |3|Press the buttons (Mechanical work)|Movement of mallets to play music (Mechanical work)|
 
+![](https://user-images.githubusercontent.com/47130994/52911712-85717300-32cd-11e9-8ed5-4762c1ca1336.PNG)
+
 
 # Flow Chart
 |Sl. No.|FUNCTIONS|
