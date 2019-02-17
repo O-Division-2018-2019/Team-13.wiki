@@ -21,6 +21,7 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |3|Provide visual entertainment|
 |4|Play more than one type of music|
 
+![](https://user-images.githubusercontent.com/47130798/52911881-ebf79080-32cf-11e9-9a98-d29b2aa548a7.PNG)
  
 # Glass Box
 
@@ -37,5 +38,5 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |6|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
 |7|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
 
-![](https://user-images.githubusercontent.com/47130798/52911881-ebf79080-32cf-11e9-9a98-d29b2aa548a7.PNG)
+
 
