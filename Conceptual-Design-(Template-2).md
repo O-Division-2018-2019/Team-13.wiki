@@ -30,3 +30,4 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |4|Selection of music|Buttons|Keypad|Voice command|-|
 |5|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Multiple stepper motor|Multiple rack and pinion mechanisms|Sliding mechanism|
 |6|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
+|7|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
