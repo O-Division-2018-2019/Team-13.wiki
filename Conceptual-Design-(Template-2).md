@@ -36,5 +36,36 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |5|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
 |6|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
 
+#Conceptual Designs
+1) Design 1
+1. Activation and deactivation of the robot:Keypad
+2. Indication of activation and deactivation of the robot:LED
+3. Selection of music:Keypad
+4. Mechanism of mallets:Rack and pinion mechanism
+5. Indicate the end of a song:Play a tune
+6. Blinking of lights on playing the music:Randomly
 
+2) Design 2
+1. Activation and deactivation of the robot:Keypad
+2. Indication of activation and deactivation of the robot:LED
+3. Selection of music:Keypad
+4. Mechanism of mallets:Multiple stepper motor
+5. Indicate the end of a song:Beep/Buzzer
+6. Blinking of lights on playing the music:Synchronized with the beats
+
+3)Design 3
+1. Activation and deactivation of the robot:Buttons
+2. Indication of activation and deactivation of the robot:LED
+3. Selection of music:Buttons
+4. Mechanism of mallets:3 Stepper motor mechanism
+5. Indicate the end of a song:Characteristic time gap
+6. Blinking of lights on playing the music:Randomly
+
+4) Design 4
+1. Activation and deactivation of the robot:Keypad
+2. Indication of activation and deactivation of the robot:Play a tune
+3. Selection of music:Keypad
+4. Mechanism of mallets:Pulley system
+5. Indicate the end of a song:Characteristic time gap
+6. Blinking of lights on playing the music:Randomly
 
