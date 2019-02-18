@@ -13,7 +13,7 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 ![](https://user-images.githubusercontent.com/47130994/52911712-85717300-32cd-11e9-8ed5-4762c1ca1336.PNG)
 
 
-# Flow Chart
+# Functions
 |Sl. No.|FUNCTIONS|
 |---|--|
 |1|It should be automatic|
@@ -21,11 +21,11 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |3|Play more than one type of music|
 |4|Provide visual entertainment|
 
-![](https://user-images.githubusercontent.com/47130798/52911881-ebf79080-32cf-11e9-9a98-d29b2aa548a7.PNG)
+
  
 # Glass Box
 
-![](https://user-images.githubusercontent.com/47130798/52911821-29a7e980-32cf-11e9-8b87-5cb0da1aedc6.PNG)
+
 
 # Morphological Chart
 |Sl. No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
