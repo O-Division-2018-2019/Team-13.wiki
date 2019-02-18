@@ -89,10 +89,10 @@ Design a user friendly Robot Musician which plays rhythmic and melodious music w
 3. There should be volume adjustment facility
 4. The tempo of the music should be moderate
 5. Provide visual entertainment in the form of LED lights
-6. A bulb should indicate the activation of the robot
+6. An LED should indicate the activation of the robot
 
 
 ### Problem definition version 1.3
-Design a user friendly automatic Robot Musician which plays rhythmic and melodious music with Xylophone having 13 keys to entertain the people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches and the budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.It should have features like a bulb indicating its active mode, volume adjustability and play more than one type of music with moderate tempo.It should also provide visual entertainment in the form of LED lighting.
+Design a user friendly automatic Robot Musician which plays rhythmic and melodious music with Xylophone having 13 keys to entertain the people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches and the budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.It should have features like an LED indicating its active mode, volume adjustability and play more than one type of music with moderate tempo.It should also provide visual entertainment in the form of LED lighting.
 
 
