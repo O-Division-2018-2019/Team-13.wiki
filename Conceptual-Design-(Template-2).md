@@ -12,7 +12,6 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
 ![](https://user-images.githubusercontent.com/47130994/52911712-85717300-32cd-11e9-8ed5-4762c1ca1336.PNG)
 
-
 # Functions
 |Sl. No.|FUNCTIONS|
 |---|--|
@@ -25,18 +24,17 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
  
 # Glass Box
 
-
+![glassbox nw](https://user-images.githubusercontent.com/47130994/52961866-e8dccd00-33c1-11e9-9ab6-b7aff7db5730.PNG)
 
 # Morphological Chart
 |Sl. No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---|---|---|---|---|---|
 |1|Activation and deactivation of the robot|Buttons|Sensors|Keypad|Remote|
 |2|Indication of activation and deactivation of the robot|LED|Buzzer|Play a tune|-|
-|3|Connection of mallets to the robot|Hinge join|Ball and socket joint|Nuts and bolts|Ellipsoid joint|
-|4|Selection of music|Buttons|Keypad|Voice command|-|
-|5|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Multiple stepper motor|Multiple rack and pinion mechanisms|Sliding mechanism|
-|6|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
-|7|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
+|3|Selection of music|Buttons|Keypad|Voice command|-|
+|4|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Multiple stepper motor|Multiple rack and pinion mechanisms|Sliding mechanism|
+|5|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
+|6|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
 
 
 
