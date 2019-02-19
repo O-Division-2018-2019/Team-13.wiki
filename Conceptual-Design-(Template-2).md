@@ -58,7 +58,7 @@ Rack and pinion mechanism
 5. Indicate the end of a song- Beep/Buzzer
 6. Blinking of lights on playing the music- Synchronized with the beats
 
-( ![img 2](https://user-images.githubusercontent.com/47130839/52986711-85cd5380-341e-11e9-88a4-aebbb1413b7a.jpg)
+![exp multi motor 5](https://user-images.githubusercontent.com/47130798/52987585-b662bc80-3421-11e9-876a-32af07a51912.jpg)
 
 3)Design 3
 1. Activation and deactivation of the robot- Buttons
