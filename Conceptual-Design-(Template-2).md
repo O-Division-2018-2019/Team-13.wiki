@@ -12,6 +12,8 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
 ![](https://user-images.githubusercontent.com/47130994/52911712-85717300-32cd-11e9-8ed5-4762c1ca1336.PNG)
 
+FIG 1:Black Box Representation
+
 # Functions
 |Sl. No.|FUNCTIONS|
 |---|--|
@@ -21,10 +23,13 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |4|Provide visual entertainment|
 
  ![flowchart](https://user-images.githubusercontent.com/47130994/52987541-7ef41000-3421-11e9-983c-d23bf1ad8140.PNG)
- 
+
+FIG 2: 
 # Glass Box
 
 ![glassbox nw](https://user-images.githubusercontent.com/47130994/52987377-d8a80a80-3420-11e9-907b-2a9a0dc19f80.PNG)
+
+FIG 3:Glass Box Representation
 
 # Morphological Chart
 |Sl. No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
@@ -48,6 +53,7 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
 ![exp rack and pinion 4](https://user-images.githubusercontent.com/47130798/52987400-fffed780-3420-11e9-80fc-ed92eb2459bd.jpg)
 
+FIG 4:Conceptual Design 1
 
 
 2) Design 2
@@ -60,6 +66,8 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
 ![exp multi motor 5](https://user-images.githubusercontent.com/47130798/52987585-b662bc80-3421-11e9-876a-32af07a51912.jpg)
 
+FIG 5:Conceptual Design 2
+
 3)Design 3
 1. Activation and deactivation of the robot- Buttons
 2. Indication of activation and deactivation of the robot- LED
@@ -69,6 +77,8 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 6. Blinking of lights on playing the music- Randomly
 
 ![exp triple motor 1](https://user-images.githubusercontent.com/47130928/52987968-6dac0300-3423-11e9-977d-8b2dc42a1b24.jpg)
+
+FIG 6:Conceptual Design 3
 
 4) Design 4
 1. Activation and deactivation of the robot- Keypad
@@ -81,6 +91,6 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
 ![exp sliding 2](https://user-images.githubusercontent.com/47130928/52988040-c4b1d800-3423-11e9-8e72-ce848dfe7ab1.jpg)
 
-
+FIG 7:Conceptual Design 4
 
 
