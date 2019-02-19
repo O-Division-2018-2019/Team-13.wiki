@@ -45,8 +45,10 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 5. Indicate the end of a song- Play a tune
 6. Blinking of lights on playing the music- Randomly
 
+
 ![exp rack and pinion 4](https://user-images.githubusercontent.com/47130798/52987400-fffed780-3420-11e9-80fc-ed92eb2459bd.jpg)
 Rack and pinion mechanism
+
 
 2) Design 2
 1. Activation and deactivation of the robot- Keypad
