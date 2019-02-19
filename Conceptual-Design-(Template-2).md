@@ -78,3 +78,9 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 5. Indicate the end of a song- Characteristic time gap
 6. Blinking of lights on playing the music- Randomly
 
+
+![exp sliding 2](https://user-images.githubusercontent.com/47130928/52988040-c4b1d800-3423-11e9-8e72-ce848dfe7ab1.jpg)
+
+
+
+
