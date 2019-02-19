@@ -55,6 +55,8 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 5. Indicate the end of a song- Beep/Buzzer
 6. Blinking of lights on playing the music- Synchronized with the beats
 
+( ![img 2](https://user-images.githubusercontent.com/47130839/52986711-85cd5380-341e-11e9-88a4-aebbb1413b7a.jpg)
+
 3)Design 3
 1. Activation and deactivation of the robot- Buttons
 2. Indication of activation and deactivation of the robot- LED
