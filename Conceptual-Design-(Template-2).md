@@ -24,7 +24,7 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
  
 # Glass Box
 
-![glassbox nw](https://user-images.githubusercontent.com/47130994/52961866-e8dccd00-33c1-11e9-9ab6-b7aff7db5730.PNG)
+![glassbox nw](https://user-images.githubusercontent.com/47130994/52987377-d8a80a80-3420-11e9-907b-2a9a0dc19f80.PNG)
 
 # Morphological Chart
 |Sl. No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
