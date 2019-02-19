@@ -47,7 +47,7 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 
 
 ![exp rack and pinion 4](https://user-images.githubusercontent.com/47130798/52987400-fffed780-3420-11e9-80fc-ed92eb2459bd.jpg)
-Rack and pinion mechanism
+
 
 
 2) Design 2
