@@ -22,7 +22,7 @@ FIG 1:Black Box Representation
 |3|Play more than one type of music|
 |4|Provide visual entertainment|
 
- ![flowchart](https://user-images.githubusercontent.com/47130994/52987541-7ef41000-3421-11e9-983c-d23bf1ad8140.PNG)
+![flow chart mod](https://user-images.githubusercontent.com/47130928/53143993-6706c280-35c0-11e9-802b-87ece1467716.PNG)
 
 FIG 2: 
 # Glass Box
