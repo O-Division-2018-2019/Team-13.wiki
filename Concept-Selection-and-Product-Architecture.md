@@ -86,18 +86,31 @@
 ### Interaction details
 * **MATERIAL INTERACTION:** Solids,liquids and gases that flow from one sub system to next.
 * **ENERGY INTERACTION:** Energies that must be transmitted or shielded between sub systems.
-*** DATA INTERACTION:** Signals(tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
+* **DATA INTERACTION:** Signals(tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
 * **SPATIAL INTERACTION:** Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems.
 
-|---|**OPERATION SYSTEM**|---|---|
-|---|---|----|---|
+
+### 1. OPERATION SYSTEM
 ||NOTIFICATION SYSTEM|MUSIC SYSTEM|ENTERTAINMENT SYSTEM|
+|---|----|---|--|
 |Energy interaction|Yes|Yes|Yes|
 |Data interaction|Yes|No|Yes|
 |Material interaction|No|No|No|
 |Spacial interaction|Yes|Yes|Yes|
 
+**EXPLANATION:**
+1) ENERGY TRANSFER:
 
+Since current flows through all the sub systems, energy is transferred in the for of electricity.
+
+2) DATA TRANSFER:
+
+Between Notification and operation system:
+When the robot is operated, the data is transferred in the form of signals to glow the LED.
+
+3) SPACIAL INTERACTION:
+
+All the subsystems are placed in contact with each other.  
 
 
 
