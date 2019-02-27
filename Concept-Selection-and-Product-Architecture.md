@@ -67,9 +67,11 @@
 |  |Cost|+|This design uses a single motor that is easily available and affordable|
 
 
+
 ## Clustering of functions and sub-functions into subsystems in function tree
 
 ![sub function tree](https://user-images.githubusercontent.com/47130994/53516605-b2eec580-3af2-11e9-93ca-8ea76fa1c472.PNG)
+
 
 
 ## Identified list of sub systems
@@ -81,6 +83,7 @@
 |03|Music system|
 |04|Entertainment system|
 
+
 ## System interaction
 
 ### Interaction details
@@ -88,6 +91,7 @@
 * **ENERGY INTERACTION:** Energies that must be transmitted or shielded between sub systems.
 * **DATA INTERACTION:** Signals(tactile, acoustic, electrical, visual, etc.) that must be processed from one sub system to the next.
 * **SPATIAL INTERACTION:** Geometrical dimensions, degrees of freedom, tolerances and constraints that must be maintained between the sub systems.
+
 
 
 ### 1. OPERATION SYSTEM
@@ -111,6 +115,7 @@ When the robot is operated, the data is transferred in the form of signals to gl
 3) SPACIAL INTERACTION:
 
 All the subsystems are placed in contact with each other.  
+
 
 
 ### 2. NOTIFICATION SYSTEM
@@ -140,6 +145,7 @@ When the music ends, signals are sent to the notification system to indicate it.
 All the subsystems are placed in contact with each other.
 
 
+
 ### 3.MUSIC SYSTEM
 ||OPERATION SYSTEM|NOTIFICATION SYSTEM|ENTERTAINMENT SYSTEM|
 |---|----|---|--|
@@ -166,7 +172,8 @@ When the music ends, signals are sent to the notification system to indicate it.
 All the subsystems are placed in contact with each other.
 
 
-### 3. ENTERTAINMENT SYSTEM
+
+### 4. ENTERTAINMENT SYSTEM
 ||OPERATION SYSTEM|NOTIFICATION SYSTEM|MUSIC SYSTEM|
 |---|----|---|--|
 |Energy interaction|Yes|Yes|Yes|
@@ -187,3 +194,7 @@ When the music begins, signals are sent to the entertainment system to glow the 
 3) SPACIAL INTERACTION:
 
 All the subsystems are placed in contact with each other.
+
+
+## Component Hierarchy
+
