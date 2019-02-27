@@ -39,41 +39,31 @@
 
 |Design Idea No.|Objectives|Score Given|Justification|
 |---------------|----------|-----------|-------------|
-|01|User friendly|
-|  |Entertainment purpose|
-|  |Play xylophone|
-|  |Play melodious music|
-|  |Portable|
-|  |Cost|
+|01|User friendly|+|
+|  |Entertainment purpose|0|
+|  |Play xylophone|0|
+|  |Play melodious music|0|
+|  |Portable|0|
+|  |Cost|-|
 
 
 |Design Idea No.|Objectives|Score Given|Justification|
 |---------------|----------|-----------|-------------|
-|02|User friendly|
-|  |Entertainment purpose|
-|  |Play xylophone|
-|  |Play melodious music|
-|  |Portable|
-|  |Cost|
+|02|User friendly|+|
+|  |Entertainment purpose|-|
+|  |Play xylophone|+|
+|  |Play melodious music|0|
+|  |Portable|-|
+|  |Cost|--|
 
 
 |Design Idea No.|Objectives|Score Given|Justification|
 |---------------|----------|-----------|-------------|
-|03|User friendly|
-|  |Entertainment purpose|
-|  |Play xylophone|
-|  |Play melodious music|
-|  |Portable|
-|  |Cost|
-
-
-|Design Idea No.|Objectives|Score Given|Justification|
-|---------------|----------|-----------|-------------|
-|04|User friendly|
-|  |Entertainment purpose|
-|  |Play xylophone|
-|  |Play melodious music|
-|  |Portable|
-|  |Cost|
+|04|User friendly|+|
+|  |Entertainment purpose|0|
+|  |Play xylophone|0|
+|  |Play melodious music|0|
+|  |Portable|+|
+|  |Cost|+|
 
 
