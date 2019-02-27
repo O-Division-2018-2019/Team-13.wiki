@@ -1,4 +1,4 @@
-**Below are the identified prioritized objectives**
+## Below are the identified prioritized objectives
 
 
 1. User friendly
@@ -8,7 +8,7 @@
 1. Portable
 1. Cost
 
-**Weights assigned to prioritized objectives**
+## Weights assigned to prioritized objectives
 
 |Objectives|Weights|
 |----------|-------|
@@ -19,7 +19,7 @@
 |Portable|04|
 |Cost|03|
 
-**PUGH Chart**
+## PUGH Chart
 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
@@ -198,3 +198,4 @@ All the subsystems are placed in contact with each other.
 
 ## Component Hierarchy
 
+![component hierarchy](https://user-images.githubusercontent.com/47130994/53521532-6315fb80-3afe-11e9-959f-9bf45f7b8315.PNG)
