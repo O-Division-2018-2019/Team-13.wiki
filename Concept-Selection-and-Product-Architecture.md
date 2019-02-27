@@ -113,5 +113,74 @@ When the robot is operated, the data is transferred in the form of signals to gl
 All the subsystems are placed in contact with each other.  
 
 
+### 2. NOTIFICATION SYSTEM
+||OPERATION SYSTEM|MUSIC SYSTEM|ENTERTAINMENT SYSTEM|
+|---|----|---|--|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|Yes|No|No|
+|Material interaction|No|No|No|
+|Spacial interaction|Yes|Yes|Yes|
+
+**EXPLANATION:**
+1) ENERGY TRANSFER:
+
+Since current flows through all the sub systems, energy is transferred in the for of electricity.
+
+2) DATA TRANSFER:
+
+Between Notification and operation system:
+When the robot is operated, the data is transferred in the form of signals to glow the LED.
 
 
+3) SPACIAL INTERACTION:
+
+All the subsystems are placed in contact with each other.
+
+
+### 3.MUSIC SYSTEM
+||OPERATION SYSTEM|NOTIFICATION SYSTEM|ENTERTAINMENT SYSTEM|
+|---|----|---|--|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|No|Yes|Yes|
+|Material interaction|No|No|No|
+|Spacial interaction|Yes|Yes|Yes|
+
+**EXPLANATION:**
+1) ENERGY TRANSFER:
+
+Since current flows through all the sub systems, energy is transferred in the for of electricity.
+
+2) DATA TRANSFER:
+
+Between Music and entertainment system:
+When the music begins, signals are sent to the entertainment system to glow the LEDs.
+
+Between Music and Notification system:
+When the music ends, signals are sent to the notification system to indicate it.
+
+3) SPACIAL INTERACTION:
+
+All the subsystems are placed in contact with each other.
+
+
+### 3. ENTERTAINMENT SYSTEM
+||OPERATION SYSTEM|NOTIFICATION SYSTEM|MUSIC SYSTEM|
+|---|----|---|--|
+|Energy interaction|Yes|Yes|Yes|
+|Data interaction|No|No|Yes|
+|Material interaction|No|No|No|
+|Spacial interaction|Yes|Yes|Yes|
+
+**EXPLANATION:**
+1) ENERGY TRANSFER:
+
+Since current flows through all the sub systems, energy is transferred in the for of electricity.
+
+2) DATA TRANSFER:
+
+Between Music and entertainment system:
+When the music begins, signals are sent to the entertainment system to glow the LEDs.
+
+3) SPACIAL INTERACTION:
+
+All the subsystems are placed in contact with each other.
