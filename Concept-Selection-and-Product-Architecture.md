@@ -29,9 +29,9 @@
 |Melodious music|06|0|0|Datum|0|
 |Portable|04|0|-|Datum|+|
 |Cost|03|-|--|Datum|+|
-|+Score||+9|13|-|16|
+|+Score||+9|09|-|16|
 |-score||-3|-18|-|0|
-|Total||06|-5|-|16|
+|Total||06|-9|-|16|
 
  The Best Concept Selected Is **Design Idea 04**
 
@@ -44,7 +44,7 @@
 |  |Play xylophone|0||
 |  |Play melodious music|0||
 |  |Portable|0||
-|  |Cost|-||This  uses more stepper motor  which is a constrain|
+|  |Cost|-|This uses more stepper motor  which is a constrain|
 
 
 |Design Idea No.|Objectives|Score Given|Justification|
