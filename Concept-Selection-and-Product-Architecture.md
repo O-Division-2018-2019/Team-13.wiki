@@ -67,3 +67,7 @@
 |  |Cost|+|This design uses a single motor that is easily available and affordable|
 
 
+## Clustering of functions and sub-functions into subsystems in function tree
+
+
+
