@@ -33,7 +33,6 @@
 |-score||-3|-10|-|0|
 |Total||06|07|-|17|
 
- The Best Concept Selected Is **Design Idea 04**
 
 **Justification**
 
@@ -65,6 +64,9 @@
 |  |Play melodious music|0|
 |  |Portable|+|As the set up is compact it is easily transportable|
 |  |Cost|+|This design uses a single motor that is easily available and affordable|
+
+
+The Best Concept Selected Is **Design Idea 04**
 
 
 
