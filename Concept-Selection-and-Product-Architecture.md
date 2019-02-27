@@ -94,7 +94,7 @@
 ||NOTIFICATION SYSTEM|MUSIC SYSTEM|ENTERTAINMENT SYSTEM|
 |---|----|---|--|
 |Energy interaction|Yes|Yes|Yes|
-|Data interaction|Yes|No|Yes|
+|Data interaction|Yes|No|No|
 |Material interaction|No|No|No|
 |Spacial interaction|Yes|Yes|Yes|
 
@@ -117,7 +117,7 @@ All the subsystems are placed in contact with each other.
 ||OPERATION SYSTEM|MUSIC SYSTEM|ENTERTAINMENT SYSTEM|
 |---|----|---|--|
 |Energy interaction|Yes|Yes|Yes|
-|Data interaction|Yes|No|No|
+|Data interaction|Yes|Yes|No|
 |Material interaction|No|No|No|
 |Spacial interaction|Yes|Yes|Yes|
 
@@ -130,6 +130,9 @@ Since current flows through all the sub systems, energy is transferred in the fo
 
 Between Notification and operation system:
 When the robot is operated, the data is transferred in the form of signals to glow the LED.
+
+Between Music and Notification system:
+When the music ends, signals are sent to the notification system to indicate it.
 
 
 3) SPACIAL INTERACTION:
