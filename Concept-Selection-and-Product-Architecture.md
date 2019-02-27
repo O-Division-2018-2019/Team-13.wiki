@@ -33,3 +33,47 @@
 |-score||-3|-2|-|0|
 |Total||06|14|-|16|
 
+ The Best Concept Selected Is **Design Idea 04**
+
+**Justification**
+
+|Design Idea No.|Objectives|Score Given|Justification|
+|---------------|----------|-----------|-------------|
+|01|User friendly|
+|  |Entertainment purpose|
+|  |Play xylophone|
+|  |Play melodious music|
+|  |Portable|
+|  |Cost|
+
+
+|Design Idea No.|Objectives|Score Given|Justification|
+|---------------|----------|-----------|-------------|
+|02|User friendly|
+|  |Entertainment purpose|
+|  |Play xylophone|
+|  |Play melodious music|
+|  |Portable|
+|  |Cost|
+
+
+|Design Idea No.|Objectives|Score Given|Justification|
+|---------------|----------|-----------|-------------|
+|03|User friendly|
+|  |Entertainment purpose|
+|  |Play xylophone|
+|  |Play melodious music|
+|  |Portable|
+|  |Cost|
+
+
+|Design Idea No.|Objectives|Score Given|Justification|
+|---------------|----------|-----------|-------------|
+|04|User friendly|
+|  |Entertainment purpose|
+|  |Play xylophone|
+|  |Play melodious music|
+|  |Portable|
+|  |Cost|
+
+
