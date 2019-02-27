@@ -24,14 +24,14 @@
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
 |User friendly|09|+|+|Datum|+|
-|Entertainment|08|0|-|Datum|0|
+|Entertainment|08|0|+|Datum|+|
 |Play xylophone|07|0|0|Datum|0|
 |Melodious music|06|0|0|Datum|0|
 |Portable|04|0|-|Datum|+|
 |Cost|03|-|--|Datum|+|
-|+Score||+9|09|-|16|
-|-score||-3|-18|-|0|
-|Total||06|-9|-|16|
+|+Score||+9|17|-|17|
+|-score||-3|-10|-|0|
+|Total||06|07|-|17|
 
  The Best Concept Selected Is **Design Idea 04**
 
@@ -50,20 +50,20 @@
 |Design Idea No.|Objectives|Score Given|Justification|
 |---------------|----------|-----------|-------------|
 |02|User friendly|+|The activation and deactivation of robot is done by using keypad|
-|  |Entertainment purpose|-|As there is no sound disturbance due to the use of electromangnets .its is better one|
+|  |Entertainment purpose|-|There is no sound disturbance due to the use of electromangnets. Hence its is better one|
 |  |Play xylophone|0||
 |  |Play melodious music|0||
-|  |Portable|-|As the set up is compact it is easily transportable|
-|  |Cost|--|This robot uses 13 electromagnets which  is too much expensive |
+|  |Portable|-|The set up is not compact due to the use of 13 mallets. Hence it is not easily transportable|
+|  |Cost|--|This robot uses 13 electromagnets which is much expensive|
 
 
 |Design Idea No.|Objectives|Score Given|Justification|
 |---------------|----------|-----------|-------------|
 |04|User friendly|+|The activation and deactivation of robot is done by using keypad|
-|  |Entertainment purpose|0|
+|  |Entertainment purpose|+|The use of pulleys leads to less sound disturbance|
 |  |Play xylophone|0|
 |  |Play melodious music|0|
 |  |Portable|+|As the set up is compact it is easily transportable|
-|  |Cost|+|This design uses a single motor and is easily affordable|
+|  |Cost|+|This design uses a single motor that is easily available and affordable|
 
 
