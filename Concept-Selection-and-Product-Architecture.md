@@ -1,12 +1,12 @@
 **Below are the identified prioritized objectives**
 
 
-* 1.User friendly
-* 2.Entertainment purpose
-* 3.Play xylophone
-* 4.Play melodious music
-* 5.Portable
-* 6.Cost
+ 1.User friendly
+ 2.Entertainment purpose
+ 3.Play xylophone
+ 4.Play melodious music
+ 5.Portable
+ 6.Cost
 
 **Weights assigned to prioritized objectives**
 
@@ -50,7 +50,7 @@
 |Design Idea No.|Objectives|Score Given|Justification|
 |---------------|----------|-----------|-------------|
 |02|User friendly|+|The activation and deactivation of robot is done by using keypad|
-|  |Entertainment purpose|-|There is no sound disturbance due to the use of electromangnets. Hence its is better one|
+|  |Entertainment purpose|+|There is no sound disturbance due to the use of electromangnets. Hence its is better one|
 |  |Play xylophone|0||
 |  |Play melodious music|0||
 |  |Portable|-|The set up is not compact due to the use of 13 mallets. Hence it is not easily transportable|
