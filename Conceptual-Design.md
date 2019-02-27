@@ -7,8 +7,7 @@ Design a user friendly automatic Robot Musician which plays rhythmic and melodio
 |Sl. No.|INPUTS|OUTPUTS|
 |---|---|---|
 |1|Power Supply(Energy)|Mechanical energy,Sound energy,Light energy|
-|2|Programs(Data)|Selection of particular music (Data)|
-|3|Press the buttons (Mechanical work)|Movement of mallets to play music (Mechanical work)|
+|2|Press the buttons(Data)|Movement of mallets to play music (Data)|
 
 ![black box mod](https://user-images.githubusercontent.com/47130928/53143946-3aeb4180-35c0-11e9-95a9-c1b212b76067.PNG)
 
