@@ -23,13 +23,13 @@
 
 |Objectives|Weightage|Design idea 1|Design idea 2|Design idea 3|Design idea 4|
 |----------|---------|-------------|-------------|-------------|-------------|
-|User friendly|
-|Entertainment|
-|Play xylophone|
-|Melodious music|
-|Portable| 
-|Cost|
-|+Score|
-|-score|
-
+|User friendly|09|+|+|Datum|+|
+|Entertainment|08|0|-|Datum|0|
+|Play xylophone|07|0|+|Datum|0|
+|Melodious music|06|0|0|Datum|0|
+|Portable|04|0|-|Datum|+|
+|Cost|03|-|--|Datum|+|
+|+Score||+9|16|-|16|
+|-score||-3|-2|-|0|
+|Total||06|14|-|16|
 
