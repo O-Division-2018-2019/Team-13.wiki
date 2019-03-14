@@ -50,3 +50,4 @@ COMPLETE BILL OF MATERIALS
 
 **ELECTRONIC CIRCUIT SYSTEM**
 
+(![circuit diagram](https://user-images.githubusercontent.com/47130839/54331894-f17f9680-4641-11e9-9911-e539bc7ba979.jpg)
