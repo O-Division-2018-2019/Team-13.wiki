@@ -69,7 +69,7 @@ COMPLETE BILL OF MATERIALS
 
 4.Entertainment system
 
-![sys 4](https://user-images.githubusercontent.com/47130798/54332228-4374ec00-4643-11e9-9677-e7fc5b24c477.png)
+![sys4](https://user-images.githubusercontent.com/47130798/54332685-52f53480-4645-11e9-859d-04f7973c94e9.png)
 
 5.Complete integrated system
 
