@@ -56,6 +56,11 @@ COMPLETE BILL OF MATERIALS
 
 
 1.Operation system
+
 ![sys 1](https://user-images.githubusercontent.com/47130798/54332141-dcefce00-4642-11e9-8f65-0af3dfc09ea2.png)
+
+2.Notification system
+
+![sys 2](https://user-images.githubusercontent.com/47130798/54332162-fa249c80-4642-11e9-9f9a-83e6ecd1aa48.png)
 
 
