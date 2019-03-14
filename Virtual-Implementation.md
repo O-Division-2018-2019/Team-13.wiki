@@ -5,7 +5,7 @@
 
 |SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |---|---|---|---|---|---|
-|1|Switch|--||1|--|
+|1|Switch|--|--|1|--|
 
 2.Notification System
 
