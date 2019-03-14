@@ -67,5 +67,10 @@ COMPLETE BILL OF MATERIALS
 
 ![sys 3](https://user-images.githubusercontent.com/47130798/54332203-28a27780-4643-11e9-8e8e-07cbd08cf975.png)
 
+4.Entertainment system
+
+![sys 4](https://user-images.githubusercontent.com/47130798/54332228-4374ec00-4643-11e9-9677-e7fc5b24c477.png)
+
+
 
 
