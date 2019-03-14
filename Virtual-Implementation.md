@@ -47,3 +47,6 @@ COMPLETE BILL OF MATERIALS
 |8|Battery|--|12 V|1|--|
 |9|LEDs|--|--|9|--|
 |10|Switch|--|--|4|--|
+
+**ELECTRONIC CIRCUIT SYSTEM**
+
