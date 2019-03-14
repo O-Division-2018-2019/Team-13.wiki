@@ -71,6 +71,11 @@ COMPLETE BILL OF MATERIALS
 
 ![sys 4](https://user-images.githubusercontent.com/47130798/54332228-4374ec00-4643-11e9-9677-e7fc5b24c477.png)
 
+5.Complete integrated system
+
+![sys](https://user-images.githubusercontent.com/47130798/54332258-64d5d800-4643-11e9-9dc7-d0d1e05833fd.png)
+
+
 
 
 
