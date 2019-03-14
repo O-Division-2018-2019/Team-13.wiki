@@ -1,2 +1,49 @@
 
 **Bill Of Materials**
+
+1.Operation system
+
+|SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
+|---|---|---|---|---|---|
+|1|Switch|--||1|--|
+
+2.Notification System
+
+|SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
+|---|---|---|---|---|---|
+|1|LEDs|--|---|1|--|
+
+
+3.Music system
+
+|SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
+|---|---|---|---|---|---|
+|1|DC Geared motor|--|12V, 10 rpm|1|--|
+|2|Conveyor belt|Rubber sheet|70cm long and 0.3 cm wide with high strength and rough surface|1|--|
+|3|Micro controller|Arduino mega|AT2560|1|--|
+|4|Stepper Motor|--|28BYJ-48, 5V DC|1|--|
+|5|Servo motor|--|180 degree|1|--|
+|6|Housing of the bot|Acrylic sheet|--|1|Manual cutting|
+|7|Motor drivers|--|L298N|1|--|
+|8|Battery|--|12 V|1|--|
+
+4.Entertainment system
+
+|SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
+|---|---|---|---|---|---|
+|1|LEDs|--|--|8|--|
+
+COMPLETE BILL OF MATERIALS
+
+|SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
+|---|---|---|---|---|---|
+|1|DC Geared motor|--|12V, 10 rpm|1|--|
+|2|Conveyor belt|Rubber sheet|70cm long and 0.3 cm wide with high strength and rough surface|1|--|
+|3|Micro controller|Arduino mega|AT2560|1|--|
+|4|Stepper Motor|--|28BYJ-48, 5V DC|1|--|
+|5|Servo motor|--|180 degree|1|--|
+|6|Housing of the bot|Acrylic sheet|--|1|Manual cutting|
+|7|Motor drivers|--|L298N|1|--|
+|8|Battery|--|12 V|1|--|
+|9|LEDs|--|--|9|--|
+|10|Switch|--|--|4|--|
