@@ -55,5 +55,7 @@ COMPLETE BILL OF MATERIALS
 **Flow chart**
 
 
-1.
+1.Operation system
+![sys 1](https://user-images.githubusercontent.com/47130798/54332141-dcefce00-4642-11e9-8f65-0af3dfc09ea2.png)
+
 
