@@ -63,4 +63,9 @@ COMPLETE BILL OF MATERIALS
 
 ![sys 2](https://user-images.githubusercontent.com/47130798/54332162-fa249c80-4642-11e9-9f9a-83e6ecd1aa48.png)
 
+3.Music system
+
+![sys 3](https://user-images.githubusercontent.com/47130798/54332203-28a27780-4643-11e9-8e8e-07cbd08cf975.png)
+
+
 
