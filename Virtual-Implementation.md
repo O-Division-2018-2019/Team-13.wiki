@@ -73,7 +73,7 @@ COMPLETE BILL OF MATERIALS
 
 5.Complete integrated system
 
-![sys](https://user-images.githubusercontent.com/47130798/54332258-64d5d800-4643-11e9-9dc7-d0d1e05833fd.png)
+![sys](https://user-images.githubusercontent.com/47130798/54332507-74a1ec00-4644-11e9-9fdb-b34ce92dd331.png)
 
 
 
