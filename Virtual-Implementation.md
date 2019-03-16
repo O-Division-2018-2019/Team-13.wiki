@@ -62,6 +62,7 @@ COMPLETE BILL OF MATERIALS
 
 1.Operation system
 
+![Flowchart1](https://user-images.githubusercontent.com/47130798/54471462-59b7af00-47df-11e9-8006-20e4124f2df4.jpg)
 
 2.Notification system
 
