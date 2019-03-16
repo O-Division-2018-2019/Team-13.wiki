@@ -80,6 +80,7 @@ COMPLETE BILL OF MATERIALS
 
 5.Complete integrated system
 
+![Flowchart](https://user-images.githubusercontent.com/47130798/54471505-05f99580-47e0-11e9-8355-55900e00da8e.jpg)
 
 
 
