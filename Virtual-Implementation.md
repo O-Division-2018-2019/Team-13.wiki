@@ -70,6 +70,7 @@ COMPLETE BILL OF MATERIALS
 
 3.Music system
 
+![Flowchart03](https://user-images.githubusercontent.com/47130798/54471498-d8145100-47df-11e9-8445-fb3b464c9ea6.jpg)
 
 
 4.Entertainment system
