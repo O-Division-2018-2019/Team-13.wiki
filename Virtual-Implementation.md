@@ -9,6 +9,10 @@
 |2|Micro controller|Arduino mega|AT2560|1|--|
 |3|LEDs|--|---|1|--|
 |4|Battery|--|12 V|1|--|
+|5|Breadboard|--|--|1|--|
+|6|resistors|--|10K|1|--|
+|7|Nuts and bolts|steel|--|--|--|
+|8|Multiple wires|copper|--|--|--| 
 
 2.Notification System
 
@@ -17,6 +21,12 @@
 |1|LEDs|--|---|1|--|
 |2|Micro controller|Arduino mega|AT2560|1|--|
 |3|bread board|--|--|1|--|
+|4|Battery|--|12 V|1|--|
+|5|Breadboard|--|--|1|--|
+|6|resistors|--|10K|1|--|
+|7|Nuts and bolts|steel|--|--|--|
+|8|Multiple wires|copper|--|--|--| 
+
 
 
 3.Music system
@@ -31,6 +41,11 @@
 |6|Housing of the bot|Acrylic sheet|--|1|Manual cutting|
 |7|Motor drivers|--|L298N|1|--|
 |8|Battery|--|12 V|1|--|
+|9|Breadboard|--|--|1|--|
+|10|resistors|--|10K|1|--|
+|11|Nuts and bolts|steel|--|--|--|
+|12|Multiple wires|copper|--|--|--| 
+
 
 4.Entertainment system
 
@@ -52,6 +67,12 @@ COMPLETE BILL OF MATERIALS
 |8|Battery|--|12 V|1|--|
 |9|LEDs|--|--|9|--|
 |10|Switch|--|--|4|--|
+|11|Battery|--|12 V|1|--|
+|12|Breadboard|--|--|1|--|
+|13|resistors|--|10K|1|--|
+|14|Nuts and bolts|steel|--|--|--|
+|15|Multiple wires|copper|--|--|--| 
+
 
 **ELECTRONIC CIRCUIT SYSTEM**
 
