@@ -6,6 +6,13 @@
 |SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
 |---|---|---|---|---|---|
 |1|Switch|--|--|1|--|
+|2|Micro controller|Arduino mega|AT2560|1|--|
+|3|LEDs|--|---|1|--|
+|4|Battery|--|12 V|1|--|
+
+
+
+
 
 2.Notification System
 
