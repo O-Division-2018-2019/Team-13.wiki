@@ -75,6 +75,8 @@ COMPLETE BILL OF MATERIALS
 
 4.Entertainment system
 
+![Flowchart4](https://user-images.githubusercontent.com/47130798/54471503-ee221180-47df-11e9-8a74-fc6cf976fe31.jpg)
+
 
 5.Complete integrated system
 
