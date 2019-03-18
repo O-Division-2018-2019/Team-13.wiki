@@ -95,7 +95,10 @@ COMPLETE BILL OF MATERIALS
 
 4.Notification system
 
+![Screenshot (25)](https://user-images.githubusercontent.com/47130839/54507719-9bc02c80-4968-11e9-82dc-0e18a789a023.png)
 
+
+5.Integrated circuit system 
 
 (![circuit diagram](https://user-images.githubusercontent.com/47130839/54331894-f17f9680-4641-11e9-9911-e539bc7ba979.jpg)
 
