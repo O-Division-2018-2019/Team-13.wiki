@@ -93,7 +93,7 @@ COMPLETE BILL OF MATERIALS
 
 ![Screenshot (22)](https://user-images.githubusercontent.com/47130839/54507647-3b30ef80-4968-11e9-8f2f-daf9b1909ded.png)
 
-4.Notification system
+4.Entertainment system
 
 ![Screenshot (25)](https://user-images.githubusercontent.com/47130839/54507719-9bc02c80-4968-11e9-82dc-0e18a789a023.png)
 
