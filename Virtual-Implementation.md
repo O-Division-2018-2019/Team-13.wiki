@@ -89,6 +89,10 @@ COMPLETE BILL OF MATERIALS
 
 ![Screenshot (24)](https://user-images.githubusercontent.com/47130839/54507483-9adacb00-4967-11e9-8c68-3f5825050a81.png)
 
+3.Music system 
+
+![Screenshot (22)](https://user-images.githubusercontent.com/47130839/54507569-ef7e4600-4967-11e9-8916-5fb7374298be.png)
+
 
 
 (![circuit diagram](https://user-images.githubusercontent.com/47130839/54331894-f17f9680-4641-11e9-9911-e539bc7ba979.jpg)
