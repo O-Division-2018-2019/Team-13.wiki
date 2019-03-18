@@ -110,10 +110,7 @@ COMPLETE BILL OF MATERIALS
 
 
 2.Notification system
-
-
-
-5.complete circuit 
+ 
 ![Flowchart2](https://user-images.githubusercontent.com/47130798/54471470-76ec7d80-47df-11e9-9bf5-6227110c0d14.jpg)
 
 3.Music system
