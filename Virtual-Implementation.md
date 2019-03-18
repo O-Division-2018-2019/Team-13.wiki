@@ -81,6 +81,12 @@ COMPLETE BILL OF MATERIALS
 
 **ELECTRONIC CIRCUIT SYSTEM**
 
+1.Operation system
+
+![Screenshot (23)](https://user-images.githubusercontent.com/47130839/54507243-82b67c00-4966-11e9-9857-ff137ee57e50.png)
+
+2.Notification system
+
 (![circuit diagram](https://user-images.githubusercontent.com/47130839/54331894-f17f9680-4641-11e9-9911-e539bc7ba979.jpg)
 
 **Flow chart**
