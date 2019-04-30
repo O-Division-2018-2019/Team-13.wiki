@@ -17,9 +17,8 @@ FIG 1:Black Box Representation
 |Sl. No.|FUNCTIONS|
 |---|--|
 |1|It should be automatic|
-|2|LED indicating activation of the robot|
 |3|Play more than one type of music|
-|4|Provide visual entertainment|
+
 
 ![flow chart mod](https://user-images.githubusercontent.com/47130928/53143993-6706c280-35c0-11e9-802b-87ece1467716.PNG)
 
