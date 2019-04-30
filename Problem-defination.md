@@ -13,10 +13,10 @@
    | 03| For what purpose will the robot be used?     |  Establish client's objectives          | Entertainment purpose
    | 04| In what way should the robot be designed ?    |  Establish client's objectives          | In a safe and user-friendly way
    | 05| What is the budget?                           |  Identify constraints                   | Around Rs.5000
-   | 06| What should be the size of the robot?         |  Identify constraints                   |less than 3 ft high,1 ft wide & 1 ft in length|
+   | 06| What should be the size of the robot?         |  Identify constraints                   |less than 3 ft high,1 ft wide & 2 ft in length|
    | 07| What should be the weight of the robot?|Identify Constraints|Weight should not exceed 3 Kg|
-   | 08| How many keys should the Xylophone have?        |  Identify constraints                   | 13 keys/plates|
-|09| What are the dimensions of the Xylophone?|Identify constraints|approx 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches|
+   | 08| How many keys should the Xylophone have?        |  Identify constraints                   | 8 keys/plates|
+|09| What are the dimensions of the Xylophone?|Identify constraints|approx 15 x 21.5 x 2.5 cm |
    | 10| Should there be any background music ?      |  Establish functions                    | No,the robot should not play background music.
    | 11| Should the robot be semi-automatic or fully automatic. |  Establish functions                    | Robot should be fully automatic|
 |12|What other controls should be added to the robot?|Establish functions|There should be volume control facility and the tempo of the music should be moderate|
