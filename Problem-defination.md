@@ -76,23 +76,23 @@ Design a user friendly Robot Musician which plays rhythmic and melodious music w
 1. Budget of Rs. 5000
 2. Weight of the robot should be less than 3 Kg
 3. Height should be less than 3 ft, width should be 1 ft & length should be 1 ft
-4. Number of keys on the Xylophone should be 13
-5. The dimensions of the Xylophone should be approx 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches
+4. Number of keys on the Xylophone should be 8
+5. The dimensions of the Xylophone should be approx 15 x 21.5 x 2.5 cm
 
 
 ### Problem definition version 1.2
-Design a user friendly Robot Musician which plays rhythmic and melodious music with Xylophone having 13 keys to Entertain people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.
+Design a user friendly Robot Musician which plays rhythmic and melodious music with Xylophone having 8 keys to Entertain people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 21.5 x 2.5 cm. The budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 2 ft in length and its weight should not exceed 3 Kg.
 
 ### Identify the functions
 1. The robot should be automatic
 2. It should play more than one type of music
 3. There should be volume adjustment facility
 4. The tempo of the music should be moderate
-5. Provide visual entertainment in the form of LED lights
-6. An LED should indicate the activation of the robot
+5. It should be controlled by the app
+
 
 
 ### Problem definition version 1.3
-Design a user friendly automatic Robot Musician which plays rhythmic and melodious music with Xylophone having 13 keys to entertain the people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 6.8 x 2.1 to 17.32 x 9.65 x 1.38 inches and the budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 1 ft in length and its weight should not exceed 3 Kg.It should have features like an LED indicating its active mode, volume adjustability and play more than one type of music with moderate tempo.It should also provide visual entertainment in the form of LED lighting.
+Design a user friendly automatic Robot Musician which plays rhythmic and melodious music with Xylophone having 8 keys to entertain the people.It should be portable and cheaper than the existing solutions in the market.The dimensions of the Xylophone should be 15 x 21.5 x 2.5 cm and the budget should be around Rs.5000.The dimensions of the robot should be less than 3 ft in height, 1 ft wide, 2 ft in length and its weight should not exceed 3 Kg.It should be controlled by the app and play more than one type of music with moderate tempo. 
 
 
