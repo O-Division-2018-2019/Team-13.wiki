@@ -83,7 +83,7 @@ The Best Concept Selected Is **Design Idea 04**
 |01|Operation system|
 |02|Notification system|
 |03|Music system|
-|04|Entertainment system|
+
 
 
 ## System interaction
@@ -97,12 +97,12 @@ The Best Concept Selected Is **Design Idea 04**
 
 
 ### 1. OPERATION SYSTEM
-||NOTIFICATION SYSTEM|MUSIC SYSTEM|ENTERTAINMENT SYSTEM|
-|---|----|---|--|
-|Energy interaction|Yes|Yes|Yes|
-|Data interaction|Yes|No|No|
-|Material interaction|No|No|No|
-|Spacial interaction|Yes|Yes|Yes|
+||NOTIFICATION SYSTEM|MUSIC SYSTEM|
+|---|----|---|
+|Energy interaction|Yes|Yes|
+|Data interaction|Yes|No|
+|Material interaction|No|No|
+|Spacial interaction|Yes|Yes|
 
 **EXPLANATION:**
 1) ENERGY TRANSFER:
@@ -121,12 +121,12 @@ All the subsystems are placed in contact with each other.
 
 
 ### 2. NOTIFICATION SYSTEM
-||OPERATION SYSTEM|MUSIC SYSTEM|ENTERTAINMENT SYSTEM|
-|---|----|---|--|
-|Energy interaction|Yes|Yes|Yes|
-|Data interaction|Yes|Yes|No|
-|Material interaction|No|No|No|
-|Spacial interaction|Yes|Yes|Yes|
+||OPERATION SYSTEM|MUSIC SYSTEM|
+|---|----|---|
+|Energy interaction|Yes|Yes|
+|Data interaction|Yes|Yes|
+|Material interaction|No|No|
+|Spacial interaction|Yes|Yes|
 
 **EXPLANATION:**
 1) ENERGY TRANSFER:
@@ -149,12 +149,12 @@ All the subsystems are placed in contact with each other.
 
 
 ### 3.MUSIC SYSTEM
-||OPERATION SYSTEM|NOTIFICATION SYSTEM|ENTERTAINMENT SYSTEM|
-|---|----|---|--|
-|Energy interaction|Yes|Yes|Yes|
-|Data interaction|No|Yes|Yes|
-|Material interaction|No|No|No|
-|Spacial interaction|Yes|Yes|Yes|
+||OPERATION SYSTEM|NOTIFICATION SYSTEM|
+|---|----|---|
+|Energy interaction|Yes|Yes|
+|Data interaction|No|Yes|
+|Material interaction|No|No|
+|Spacial interaction|Yes|Yes|
 
 **EXPLANATION:**
 1) ENERGY TRANSFER:
@@ -174,28 +174,6 @@ When the music ends, signals are sent to the notification system to indicate it.
 All the subsystems are placed in contact with each other.
 
 
-
-### 4. ENTERTAINMENT SYSTEM
-||OPERATION SYSTEM|NOTIFICATION SYSTEM|MUSIC SYSTEM|
-|---|----|---|--|
-|Energy interaction|Yes|Yes|Yes|
-|Data interaction|No|No|Yes|
-|Material interaction|No|No|No|
-|Spacial interaction|Yes|Yes|Yes|
-
-**EXPLANATION:**
-1) ENERGY TRANSFER:
-
-Since current flows through all the sub systems, energy is transferred in the for of electricity.
-
-2) DATA TRANSFER:
-
-Between Music and entertainment system:
-When the music begins, signals are sent to the entertainment system to glow the LEDs.
-
-3) SPACIAL INTERACTION:
-
-All the subsystems are placed in contact with each other.
 
 
 ## Component Hierarchy
