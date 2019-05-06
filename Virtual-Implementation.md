@@ -81,7 +81,7 @@ COMPLETE BILL OF MATERIALS
 
 ![Screenshot (22)](https://user-images.githubusercontent.com/47130839/54507647-3b30ef80-4968-11e9-8f2f-daf9b1909ded.png)
 
-5.Integrated circuit system 
+4.Integrated circuit system 
 
 (![circuit diagram](https://user-images.githubusercontent.com/47130839/54331894-f17f9680-4641-11e9-9911-e539bc7ba979.jpg)
 
