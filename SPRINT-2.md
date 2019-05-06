@@ -11,5 +11,25 @@ The Bluetooth module hc-05 and the application is programmed in such a way that 
 
 **INTERACTION ASPECT DETAILS**
 
+1) ENERGY TRANSFER:
+
+Since current flows through all the sub systems, energy is transferred in the form of electricity.
+
+2) DATA TRANSFER:
+
+Between Notification and operation system:
+When the application is operated in operation system signals are sent to notification system and the mallet bangs the first key .
+
+Between Music and Notification system:
+When the music begins , signals are sent to the notification system to indicate it.
+
+
+3) SPACIAL INTERACTION:
+
+All the subsystems are placed in contact with each other.
+
+
+
+
 **BUILT SUBSYSTEM PHOTO**
 
