@@ -159,12 +159,9 @@ All the subsystems are placed in contact with each other.
 **EXPLANATION:**
 1) ENERGY TRANSFER:
 
-Since current flows through all the sub systems, energy is transferred in the for of electricity.
+Since current flows through all the sub systems, energy is transferred in the form of electricity.
 
 2) DATA TRANSFER:
-
-Between Music and entertainment system:
-When the music begins, signals are sent to the entertainment system to glow the LEDs.
 
 Between Music and Notification system:
 When the music ends, signals are sent to the notification system to indicate it.
