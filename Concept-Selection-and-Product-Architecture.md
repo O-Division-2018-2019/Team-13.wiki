@@ -178,4 +178,4 @@ All the subsystems are placed in contact with each other.
 
 ## Component Hierarchy
 
-![component hierarchy](https://user-images.githubusercontent.com/47130994/53521532-6315fb80-3afe-11e9-959f-9bf45f7b8315.PNG)
+(![component hirarchy true](https://user-images.githubusercontent.com/47130994/57221962-94d7a100-701e-11e9-973d-150af21134bf.PNG)
