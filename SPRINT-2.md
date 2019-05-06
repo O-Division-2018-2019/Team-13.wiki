@@ -2,7 +2,9 @@ SUB SYSTEM:Notification System
 
 **BUILDING PHASE**
 
-This phase involves the notification system of the bot. when the music is selected in the application which is connected through  
+**FABRICATION PLAN**
 
+The Bluetooth module hc-05 and the application is programmed in such a way that when the user press  any music it taps the first key and the bluetooth module hc-05 is placed inside the box which is made up of foam board.
 
+**PROGRAM**
 
