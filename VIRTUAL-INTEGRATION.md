@@ -7,6 +7,9 @@
 
 **CIRCUIT DIAGRAM**
 
+![Screenshot (44)](https://user-images.githubusercontent.com/47130839/57224318-b63c8b00-7026-11e9-9890-7395c15d08f1.png)
+
+
 **BILL OF MATERIALS**
 
 ![WhatsApp Image 2019-05-06 at 5 14 12 PM(1)](https://user-images.githubusercontent.com/47130839/57223355-64463600-7023-11e9-9e70-880ba13b3291.jpeg)
