@@ -12,7 +12,7 @@ ENERGY TRANSFER:
 Since current flows through all the sub systems, energy is transferred in the form of electricity.
 
 DATA TRANSFER:
-Between Notification and operation system: When the robot is operated, the data is transferred in the form of signals to glow the LED.
+Between Notification and operation system: When the application is operated in operation system signals are sent to notification system and the mallet bangs the first key .
 
 SPACIAL INTERACTION:
 All the subsystems are placed in contact with each other.
