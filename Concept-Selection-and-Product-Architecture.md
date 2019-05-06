@@ -72,7 +72,7 @@ The Best Concept Selected Is **Design Idea 04**
 
 ## Clustering of functions and sub-functions into subsystems in function tree
 
-![sub function tree](https://user-images.githubusercontent.com/47130994/53516605-b2eec580-3af2-11e9-93ca-8ea76fa1c472.PNG)
+(![flow chart true](https://user-images.githubusercontent.com/47130994/57221744-e3d10680-701d-11e9-86c8-f99c2d26b868.PNG)
 
 
 
