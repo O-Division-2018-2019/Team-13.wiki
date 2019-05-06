@@ -35,9 +35,7 @@ FIG 3:Glass Box Representation
 |1|Activation and deactivation of the robot|Buttons|Sensors|Keypad|Remote|
 |2|Indication of activation and deactivation of the robot|LED|Buzzer|Play a tune|-|
 |3|Selection of music|Buttons|Keypad|Voice command|-|
-|4|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Using Electromagnets |3 Stepper motor mechanism|Sliding mechanism|
-|5|Indicate the end of a song|LED|Beeping|Play a tune|Characteristic time gap|
-|6|Blinking of lights on playing the music|Flash particular LED at corresponding beat|Light LEDs randomly without synchronizing with the beats|-|
+|4|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Using Electromagnets |3 Stepper motor mechanism|Pulley mechanism|
 
 # Conceptual Designs
 1) Design 1
@@ -45,8 +43,6 @@ FIG 3:Glass Box Representation
 2. Indication of activation and deactivation of the robot- LED
 3. Selection of music- Keypad
 4. Mechanism of mallets- Rack and pinion mechanism
-5. Indicate the end of a song- Play a tune
-6. Blinking of lights on playing the music- Randomly
 
 
 ![exp rack and pinion 4](https://user-images.githubusercontent.com/47130798/52987400-fffed780-3420-11e9-80fc-ed92eb2459bd.jpg)
@@ -59,8 +55,6 @@ FIG 4:Conceptual Design 1
 2. Indication of activation and deactivation of the robot- LED
 3. Selection of music- Keypad
 4. Mechanism of mallets- Multiple stepper motor
-5. Indicate the end of a song- Beep/Buzzer
-6. Blinking of lights on playing the music- Synchronized with the beats
 
 ![exp multi motor 5](https://user-images.githubusercontent.com/47130798/52987585-b662bc80-3421-11e9-876a-32af07a51912.jpg)
 
@@ -71,8 +65,6 @@ FIG 5:Conceptual Design 2
 2. Indication of activation and deactivation of the robot- LED
 3. Selection of music- Buttons
 4. Mechanism of mallets- 3 Stepper motor mechanism
-5. Indicate the end of a song- Characteristic time gap
-6. Blinking of lights on playing the music- Randomly
 
 ![exp triple motor 1](https://user-images.githubusercontent.com/47130928/52987968-6dac0300-3423-11e9-977d-8b2dc42a1b24.jpg)
 
@@ -83,8 +75,6 @@ FIG 6:Conceptual Design 3
 2. Indication of activation and deactivation of the robot- Play a tune
 3. Selection of music- Keypad
 4. Mechanism of mallets- Pulley system
-5. Indicate the end of a song- Characteristic time gap
-6. Blinking of lights on playing the music- Randomly
 
 
 ![exp sliding 2](https://user-images.githubusercontent.com/47130928/52988040-c4b1d800-3423-11e9-8e72-ce848dfe7ab1.jpg)
