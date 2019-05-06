@@ -20,7 +20,7 @@ FIG 1:Black Box Representation
 |3|Play more than one type of music|
 
 
-(![flow chart true](https://user-images.githubusercontent.com/47130994/57221453-f434b180-701c-11e9-9e8e-8ddd0806ec5e.PNG)
+(![flow char true](https://user-images.githubusercontent.com/47130994/57222390-fcdab700-701f-11e9-9e65-07f7bb19c18b.PNG)
 
 FIG 2: 
 # Glass Box
