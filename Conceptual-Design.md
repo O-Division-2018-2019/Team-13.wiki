@@ -25,7 +25,7 @@ FIG 1:Black Box Representation
 FIG 2: 
 # Glass Box
 
-![glassbox nw](https://user-images.githubusercontent.com/47130994/52987377-d8a80a80-3420-11e9-907b-2a9a0dc19f80.PNG)
+(![glass box true](https://user-images.githubusercontent.com/47130994/57222746-568fb100-7021-11e9-9685-ebdf381ae8d8.PNG)
 
 FIG 3:Glass Box Representation
 
