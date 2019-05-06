@@ -9,4 +9,7 @@
 
 **BILL OF MATERIALS**
 
+![WhatsApp Image 2019-05-06 at 5 14 12 PM(1)](https://user-images.githubusercontent.com/47130839/57223355-64463600-7023-11e9-9e70-880ba13b3291.jpeg)
+
+
 ![WhatsApp Image 2019-05-06 at 5 14 12 PM](https://user-images.githubusercontent.com/47130839/57223257-17faf600-7023-11e9-82fd-3dd53f832821.jpeg)
