@@ -46,25 +46,6 @@
 |11|Multiple wires|copper|--|--|--| 
 
 
-COMPLETE BILL OF MATERIALS
-
-|SL NO|PART NAME|MATERIAL WITH WHICH THE PART IS MADE UP OF|DESCRIPTION ABOUT PART|QUANTITY REQUIRED|FABRICATION PROCESS IF NEEDED|
-|---|---|---|---|---|---|
-|1|DC Geared motor|--|12V, 10 rpm|1|--|
-|2|Conveyor belt|Rubber sheet|70cm long and 0.3 cm wide with high strength and rough surface|1|--|
-|3|Micro controller|Arduino mega|AT2560|1|--|
-|4|Stepper Motor|--|28BYJ-48, 5V DC|1|--|
-|5|Servo motor|--|180 degree|1|--|
-|6|Housing of the bot|Acrylic sheet|--|1|Manual cutting|
-|7|Motor drivers|--|L298N|1|--|
-|8|Battery|--|12 V|1|--|
-|9|LEDs|--|--|10|--|
-|10|Switch|--|--|4|--|
-|11|Battery|--|12 V|1|--|
-|12|Breadboard|--|--|1|--|
-|13|resistors|--|10K|10|--|
-|14|Nuts and bolts|steel|--|--|--|
-|15|Multiple wires|copper|--|--|--| 
 
 
 **ELECTRONIC CIRCUIT SYSTEM**
@@ -76,15 +57,14 @@ COMPLETE BILL OF MATERIALS
 
 2.Notification system
 
-![Screenshot (24)](https://user-images.githubusercontent.com/47130839/54507483-9adacb00-4967-11e9-8c68-3f5825050a81.png)
+![Screenshot (45)](https://user-images.githubusercontent.com/47130839/57224200-4a5a2280-7026-11e9-96de-c3644a9d1f0a.png)
+
 
 3.Music system 
 
-![Screenshot (22)](https://user-images.githubusercontent.com/47130839/54507647-3b30ef80-4968-11e9-8f2f-daf9b1909ded.png)
+![Screenshot (45)](https://user-images.githubusercontent.com/47130839/57224200-4a5a2280-7026-11e9-96de-c3644a9d1f0a.png)
 
-4.Integrated circuit system 
 
-(![circuit diagram](https://user-images.githubusercontent.com/47130839/54331894-f17f9680-4641-11e9-9911-e539bc7ba979.jpg)
 
 **Flow chart**
 
