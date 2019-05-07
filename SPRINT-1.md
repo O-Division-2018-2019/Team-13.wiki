@@ -18,25 +18,60 @@ SPACIAL INTERACTION:
 All the subsystems are placed in contact with each other.
 
 **Program**
+
+
 void setup() {
+
+
  Serial.begin(9600);
+
+
 }
+
   
 void loop() {
+
+
   char data;
+
+
   data=Serial.read();
+
+
     if(data=='6'){
+
+
  //basic//
+
+
     }
+
+
     else if(data=='3'){
+
+
 //happy bday//
+
+
     }
+
+
     else if(data=='4'){
+
+
  //twinkle//
+
+
     }
+
+
     else if(data=='5'){
+
+
 //mary had a lil lamb//
+
+
   }
+
+
 } 
-
-
