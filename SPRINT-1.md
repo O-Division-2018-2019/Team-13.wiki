@@ -4,7 +4,7 @@
 
 **FABRICATION PLAN**
 
-In this system the Xylophone and the pulley setup are placed on a 30cm x 35cm foam board which is supported by 4 L-clamps. The pulley setup consists of 2 frames and 2 pulleys connected with nuts and bolts and an elastic belt over which there is a support that carries a toy servo motor connected to a mallet.The electrical components like arduino, breadboard and bluetooth are placed on a foam board of size 14cm x 13cm which is is covered by a case.The foam bored is covered with sticker sheets.
+The app is created in MIT-App inventor and connected to the system through Bluetooth hc-05 module. The app consists of 4 buttons used to select  4 different songs. When the 5V adapter and the app are connected to the system, the mallet returns to its initial position and one selecting the song in the app the mallet notifies the start of the song.
 
 **Interaction aspect details**
 
