@@ -71,6 +71,11 @@
 
 1.Operation system
 
+![operationsys](https://user-images.githubusercontent.com/47130798/57281383-85ad2d80-70c8-11e9-8bb3-58c0d550bf0d.png)
+
+2.Notification system
+
+
 
 
 
