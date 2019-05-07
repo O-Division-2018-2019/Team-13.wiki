@@ -79,11 +79,4 @@
 
 3.Music system
 
-
-
-
-
-
-
-
-
+![music2](https://user-images.githubusercontent.com/47130798/57281568-dfadf300-70c8-11e9-9f77-53a0cbadf82d.png)
