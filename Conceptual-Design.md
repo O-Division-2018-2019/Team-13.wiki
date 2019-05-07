@@ -17,7 +17,7 @@ FIG 1:Black Box Representation
 |Sl. No.|FUNCTIONS|
 |---|--|
 |1|It should be automatic|
-|3|Play more than one type of music|
+|2|Play more than one type of music|
 
 
 (![flow char true](https://user-images.githubusercontent.com/47130994/57222390-fcdab700-701f-11e9-9e65-07f7bb19c18b.PNG)
@@ -32,16 +32,16 @@ FIG 3:Glass Box Representation
 # Morphological Chart
 |Sl. No.|FUNCTIONS|MEAN 1|MEAN 2|MEAN 3|MEAN 4|
 |---|---|---|---|---|---|
-|1|Activation and deactivation of the robot|Buttons|Sensors|Keypad|Remote|
+|1|Activation of the robot|Buttons|Sensors|App|Remote|
 |2|Indication of activation and deactivation of the robot|LED|Buzzer|Play a tune|-|
-|3|Selection of music|Buttons|Keypad|Voice command|-|
+|3|Selection of music|Buttons|App|Voice command|-|
 |4|Mechanism of mallets|Rack and pinion mechanism with stepper motor|Using Electromagnets |3 Stepper motor mechanism|Pulley mechanism|
 
 # Conceptual Designs
 1) Design 1
-1. Activation and deactivation of the robot- Keypad
-2. Indication of activation and deactivation of the robot- LED
-3. Selection of music- Keypad
+1. Activation and deactivation of the robot- App
+2. Indication of activation of the robot- LED
+3. Selection of music- App
 4. Mechanism of mallets- Rack and pinion mechanism
 
 
@@ -51,9 +51,9 @@ FIG 4:Conceptual Design 1
 
 
 2) Design 2
-1. Activation and deactivation of the robot- Keypad
-2. Indication of activation and deactivation of the robot- LED
-3. Selection of music- Keypad
+1. Activation and deactivation of the robot- App
+2. Indication of activation of the robot- LED
+3. Selection of music- App
 4. Mechanism of mallets- Multiple stepper motor
 
 ![exp multi motor 5](https://user-images.githubusercontent.com/47130798/52987585-b662bc80-3421-11e9-876a-32af07a51912.jpg)
@@ -62,7 +62,7 @@ FIG 5:Conceptual Design 2
 
 3)Design 3
 1. Activation and deactivation of the robot- Buttons
-2. Indication of activation and deactivation of the robot- LED
+2. Indication of activation of the robot- LED
 3. Selection of music- Buttons
 4. Mechanism of mallets- 3 Stepper motor mechanism
 
@@ -71,9 +71,9 @@ FIG 5:Conceptual Design 2
 FIG 6:Conceptual Design 3
 
 4) Design 4
-1. Activation and deactivation of the robot- Keypad
-2. Indication of activation and deactivation of the robot- Play a tune
-3. Selection of music- Keypad
+1. Activation and deactivation of the robot- App
+2. Indication of activation of the robot- Play a tune
+3. Selection of music- App
 4. Mechanism of mallets- Pulley system
 
 
