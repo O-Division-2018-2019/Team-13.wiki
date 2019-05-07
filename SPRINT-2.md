@@ -28,8 +28,113 @@ When the music begins , signals are sent to the notification system to indicate 
 
 All the subsystems are placed in contact with each other.
 
+**Program**
+
+#include<Servo.h>
 
 
+int sa=180;
+
+
+Servo toy,metal;
+
+
+int pos;
+
+
+void setup() {
+
+
+metal.attach(9);
+
+
+toy.attach(8);
+
+
+metal.write(0);
+
+
+toy.write(70);
+
+
+ delay(2000);
+
+
+ Serial.begin(9600);
+
+
+}
+
+
+void bang(int del)
+
+
+{
+
+
+  toy.write(0);
+
+
+  delay(del);
+
+
+  toy.write(70);
+
+
+  delay(150);
+
+
+  }
+
+
+  void mov(int i,int del)
+
+
+  {
+
+
+  metal.write(i);
+
+
+  bang(del);
+
+
+  delay(1000);  
+
+
+  }
+
+  
+void loop() {
+
+
+  char data;
+
+
+  data=Serial.read();
+
+
+    if(data=='6'){
+
+
+ //initial key//
+
+
+ mov(sa,50);
+
+
+ //basic//
+
+
+ mov(re,50); mov(ga,50); mov(ma,50); mov(pa,50); 
+
+
+ mov(a,50); mov(b,50); mov(c,50); mov(d,50); mov(f,50);
+
+   
+ }
+
+} 
 
 **BUILT SUBSYSTEM PHOTO**
 
