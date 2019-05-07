@@ -22,7 +22,6 @@
 |12|What other controls should be added to the robot?|Establish functions|There should be volume control facility and the tempo of the music should be moderate|
    | 13| Should it indicate lowering of battery?     | Establish functions               |  No, it should not
    | 14| Should it be portable?                         |Establish functions               |  Yes,the robot should be light weight to be portable|
-  |15| What other features should the robot have?| Establish functions| Visual entertainment in the form of LED lights and a light which indicates the active mode of the robot|
 
 
 **Obtain the information basic survey and customer interaction and arrive at requirements**
@@ -86,9 +85,8 @@ Design a user friendly Robot Musician which plays rhythmic and melodious music w
 ### Identify the functions
 1. The robot should be automatic
 2. It should play more than one type of music
-3. There should be volume adjustment facility
-4. The tempo of the music should be moderate
-5. It should be controlled by the app
+3. The tempo of the music should be moderate
+4. It should be controlled by the app
 
 
 
