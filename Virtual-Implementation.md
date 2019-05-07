@@ -71,21 +71,6 @@
 
 1.Operation system
 
-![Flowchart 1](https://user-images.githubusercontent.com/47130798/54509433-8d294380-496f-11e9-8fa9-5f5e8cc8263c.jpg)
-
-
-2.Notification system
- 
-![Flowchart2](https://user-images.githubusercontent.com/47130798/54471470-76ec7d80-47df-11e9-9bf5-6227110c0d14.jpg)
-
-3.Music system
-
-![Flowchart03](https://user-images.githubusercontent.com/47130798/54471498-d8145100-47df-11e9-8445-fb3b464c9ea6.jpg)
-
-
-5.Complete integrated system
-
-![Flowchart](https://user-images.githubusercontent.com/47130798/54471505-05f99580-47e0-11e9-8355-55900e00da8e.jpg)
 
 
 
