@@ -6,7 +6,7 @@
 1. Play xylophone
 1. Play melodious music
 1. Portable
-1. Cost
+1. Cost effective
 
 ## Weights assigned to prioritized objectives
 
@@ -17,7 +17,7 @@
 |Play xylophone|07|
 |Play melodious music|06|
 |Portable|04|
-|Cost|03|
+|Cost effective|03|
 
 ## PUGH Chart
 
@@ -28,7 +28,7 @@
 |Play xylophone|07|0|0|Datum|0|
 |Melodious music|06|0|0|Datum|0|
 |Portable|04|0|-|Datum|+|
-|Cost|03|-|--|Datum|+|
+|Cost effective|03|-|--|Datum|+|
 |+Score||+9|17|-|17|
 |-score||-3|-10|-|0|
 |Total||06|07|-|17|
@@ -43,7 +43,7 @@
 |  |Play xylophone|0||
 |  |Play melodious music|0||
 |  |Portable|0||
-|  |Cost|-|This uses more stepper motor  which is a constrain|
+|  |Cost effective|-|This uses more stepper motor  which is a constrain|
 
 
 |Design Idea No.|Objectives|Score Given|Justification|
@@ -53,7 +53,7 @@
 |  |Play xylophone|0||
 |  |Play melodious music|0||
 |  |Portable|-|The set up is not compact due to the use of 13 mallets. Hence it is not easily transportable|
-|  |Cost|--|This robot uses 13 electromagnets which is much expensive|
+|  |Cost effective|--|This robot uses 13 electromagnets which is much expensive|
 
 
 |Design Idea No.|Objectives|Score Given|Justification|
@@ -63,7 +63,7 @@
 |  |Play xylophone|0|
 |  |Play melodious music|0|
 |  |Portable|+|As the set up is compact it is easily transportable|
-|  |Cost|+|This design uses a single motor that is easily available and affordable|
+|  |Cost effective|+|This design uses a single motor that is easily available and affordable|
 
 
 The Best Concept Selected Is **Design Idea 04**
@@ -112,7 +112,7 @@ Since current flows through all the sub systems, energy is transferred in the fo
 2) DATA TRANSFER:
 
 Between Notification and operation system:
-When the robot is operated, the data is transferred in the form of signals to glow the LED.
+When the app is operated in operation system, signals are sent to the notification system and mallet bangs the first key.
 
 3) SPACIAL INTERACTION:
 
@@ -136,10 +136,10 @@ Since current flows through all the sub systems, energy is transferred in the fo
 2) DATA TRANSFER:
 
 Between Notification and operation system:
-When the robot is operated, the data is transferred in the form of signals to glow the LED.
+When the app is operated in operation system, signals are sent to the notification system and mallet bangs the first key.
 
 Between Music and Notification system:
-When the music ends, signals are sent to the notification system to indicate it.
+When the music begins, signals are sent to the notification system to indicate it.
 
 
 3) SPACIAL INTERACTION:
@@ -164,7 +164,7 @@ Since current flows through all the sub systems, energy is transferred in the fo
 2) DATA TRANSFER:
 
 Between Music and Notification system:
-When the music ends, signals are sent to the notification system to indicate it.
+When the music begins, signals are sent to the notification system to indicate it.
 
 3) SPACIAL INTERACTION:
 
