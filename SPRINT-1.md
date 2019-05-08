@@ -80,3 +80,9 @@ void loop() {
 
 
 ![WhatsApp Image 2019-05-08 at 9 03 33 AM](https://user-images.githubusercontent.com/47130839/57347629-8ef1d500-7170-11e9-8873-bfd1250ee540.jpeg)
+
+### FUNCTIONALITY TEST REPORT
+
+Components:- application, Bluetooth module HC-05,arduino,5V adapter
+Input:-user interaction with application,connection to arduino to laptop through USB cable.
+Output:-Application is connected to HC-05 module. 
