@@ -223,3 +223,9 @@ void loop() {
 ### Built sub system photo
 
 ![WhatsApp Image 2019-05-08 at 9 04 47 AM](https://user-images.githubusercontent.com/47130839/57347734-f6a82000-7170-11e9-828f-70a9beb8ea4f.jpeg)
+
+**FUNCTIONALITY TEST REPORT**
+
+Components:- application, Bluetooth module HC-05,arduino,5V adapter,toy servo,metal servo,breadboard.
+ Input:-user interaction with application,arduino program to play particular song. 
+Output:-Android application connects to the bluetooth module, the robot plays required song.
