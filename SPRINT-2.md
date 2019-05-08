@@ -140,4 +140,11 @@ void loop() {
 
 ![WhatsApp Image 2019-05-08 at 9 04 14 AM](https://user-images.githubusercontent.com/47130839/57347703-d8dabb00-7170-11e9-8ce3-74bf00e09f39.jpeg)
 
+### FUNCTIONALITY TEST REPORT
+
+Components:- application, Bluetooth module HC-05,arduino,5V adapter,toy servo,metal servo.
+Input:-user interaction with application,arduino program to bang  key once before start of any song.
+Output:-To bang key once before start of any song.
+
+
 
